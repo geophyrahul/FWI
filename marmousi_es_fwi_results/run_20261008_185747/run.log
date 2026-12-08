@@ -1,0 +1,412 @@
+2026-10-08 18:57:47,282 - INFO - ============================================================
+2026-10-08 18:57:47,283 - INFO - EXTENDED-SPACE FWI RUN CONFIGURATION (parallel, 12 workers)
+2026-10-08 18:57:47,283 - INFO - ============================================================
+2026-10-08 18:57:47,283 - INFO - Save directory   : marmousi_es_fwi_results/run_20261008_185747
+2026-10-08 18:57:47,284 - INFO - Iterations       : 200
+2026-10-08 18:57:47,284 - INFO - Grid shape       : (272, 56)  (nbl=20)
+2026-10-08 18:57:47,284 - INFO - Shots / receivers: 24 / 400
+2026-10-08 18:57:47,284 - INFO - dt / nt          : 7.4580 ms / 1812
+2026-10-08 18:57:47,285 - INFO - EPS / STEP_SCALE / USE_DUAL: 0.001 / 3.0 / False
+2026-10-08 18:57:47,285 - INFO - Start model RMS error: 0.3379 km/s
+2026-10-08 18:57:47,285 - INFO - ============================================================
+2026-10-08 18:57:49,614 - INFO -   max|dm|=6.5067e-03  max(m)=4.4451e-01
+2026-10-08 18:57:49,698 - INFO - Iteration 1/200 done in 2.4s  phi=3.5285e+08  alpha=2.1567e-10  model RMS err=0.3369 km/s
+2026-10-08 18:57:52,129 - INFO -   max|dm|=6.0379e-03  max(m)=4.4451e-01
+2026-10-08 18:57:52,221 - INFO - Iteration 2/200 done in 2.5s  phi=2.8512e+08  alpha=2.1711e-10  model RMS err=0.3355 km/s
+2026-10-08 18:57:54,662 - INFO -   max|dm|=5.4983e-03  max(m)=4.4451e-01
+2026-10-08 18:57:54,749 - INFO - Iteration 3/200 done in 2.5s  phi=2.2909e+08  alpha=2.1820e-10  model RMS err=0.3335 km/s
+2026-10-08 18:57:57,898 - INFO -   max|dm|=4.9953e-03  max(m)=4.4451e-01
+2026-10-08 18:57:57,985 - INFO - Iteration 4/200 done in 3.2s  phi=1.8790e+08  alpha=2.2003e-10  model RMS err=0.3309 km/s
+2026-10-08 18:58:00,426 - INFO -   max|dm|=4.5652e-03  max(m)=4.4451e-01
+2026-10-08 18:58:00,514 - INFO - Iteration 5/200 done in 2.5s  phi=1.5898e+08  alpha=2.2308e-10  model RMS err=0.3276 km/s
+2026-10-08 18:58:02,849 - INFO -   max|dm|=4.1964e-03  max(m)=4.4451e-01
+2026-10-08 18:58:02,937 - INFO - Iteration 6/200 done in 2.4s  phi=1.3825e+08  alpha=2.2714e-10  model RMS err=0.3240 km/s
+2026-10-08 18:58:05,124 - INFO -   max|dm|=3.8692e-03  max(m)=4.4451e-01
+2026-10-08 18:58:05,195 - INFO - Iteration 7/200 done in 2.3s  phi=1.2260e+08  alpha=2.3181e-10  model RMS err=0.3200 km/s
+2026-10-08 18:58:07,299 - INFO -   max|dm|=3.5699e-03  max(m)=4.4451e-01
+2026-10-08 18:58:07,372 - INFO - Iteration 8/200 done in 2.2s  phi=1.1008e+08  alpha=2.3681e-10  model RMS err=0.3160 km/s
+2026-10-08 18:58:09,802 - INFO -   max|dm|=3.2909e-03  max(m)=4.4451e-01
+2026-10-08 18:58:09,874 - INFO - Iteration 9/200 done in 2.5s  phi=9.9628e+07  alpha=2.4198e-10  model RMS err=0.3118 km/s
+2026-10-08 18:58:12,314 - INFO -   max|dm|=3.0281e-03  max(m)=4.4451e-01
+2026-10-08 18:58:12,404 - INFO - Iteration 10/200 done in 2.5s  phi=9.0633e+07  alpha=2.4729e-10  model RMS err=0.3077 km/s
+2026-10-08 18:58:14,506 - INFO -   max|dm|=2.7965e-03  max(m)=4.4451e-01
+2026-10-08 18:58:14,596 - INFO - Iteration 11/200 done in 2.2s  phi=8.2753e+07  alpha=2.5272e-10  model RMS err=0.3037 km/s
+2026-10-08 18:58:16,786 - INFO -   max|dm|=2.6847e-03  max(m)=4.4451e-01
+2026-10-08 18:58:16,859 - INFO - Iteration 12/200 done in 2.3s  phi=7.5779e+07  alpha=2.5829e-10  model RMS err=0.2997 km/s
+2026-10-08 18:58:19,298 - INFO -   max|dm|=2.5798e-03  max(m)=4.4451e-01
+2026-10-08 18:58:19,388 - INFO - Iteration 13/200 done in 2.5s  phi=6.9565e+07  alpha=2.6398e-10  model RMS err=0.2959 km/s
+2026-10-08 18:58:21,548 - INFO -   max|dm|=2.4797e-03  max(m)=4.4451e-01
+2026-10-08 18:58:21,639 - INFO - Iteration 14/200 done in 2.3s  phi=6.4004e+07  alpha=2.6977e-10  model RMS err=0.2921 km/s
+2026-10-08 18:58:23,798 - INFO -   max|dm|=2.3832e-03  max(m)=4.4451e-01
+2026-10-08 18:58:23,871 - INFO - Iteration 15/200 done in 2.2s  phi=5.9013e+07  alpha=2.7562e-10  model RMS err=0.2884 km/s
+2026-10-08 18:58:25,987 - INFO -   max|dm|=2.2892e-03  max(m)=4.4451e-01
+2026-10-08 18:58:26,062 - INFO - Iteration 16/200 done in 2.2s  phi=5.4521e+07  alpha=2.8147e-10  model RMS err=0.2849 km/s
+2026-10-08 18:58:28,297 - INFO -   max|dm|=2.2074e-03  max(m)=4.4451e-01
+2026-10-08 18:58:28,369 - INFO - Iteration 17/200 done in 2.3s  phi=5.0470e+07  alpha=2.8727e-10  model RMS err=0.2814 km/s
+2026-10-08 18:58:30,467 - INFO -   max|dm|=2.1263e-03  max(m)=4.4451e-01
+2026-10-08 18:58:30,541 - INFO - Iteration 18/200 done in 2.2s  phi=4.6811e+07  alpha=2.9296e-10  model RMS err=0.2781 km/s
+2026-10-08 18:58:32,892 - INFO -   max|dm|=2.0456e-03  max(m)=4.4451e-01
+2026-10-08 18:58:32,965 - INFO - Iteration 19/200 done in 2.4s  phi=4.3499e+07  alpha=2.9848e-10  model RMS err=0.2748 km/s
+2026-10-08 18:58:35,390 - INFO -   max|dm|=1.9655e-03  max(m)=4.4451e-01
+2026-10-08 18:58:35,461 - INFO - Iteration 20/200 done in 2.5s  phi=4.0496e+07  alpha=3.0378e-10  model RMS err=0.2717 km/s
+2026-10-08 18:58:37,889 - INFO -   max|dm|=1.8858e-03  max(m)=4.4451e-01
+2026-10-08 18:58:37,962 - INFO - Iteration 21/200 done in 2.5s  phi=3.7770e+07  alpha=3.0882e-10  model RMS err=0.2686 km/s
+2026-10-08 18:58:40,160 - INFO -   max|dm|=1.8182e-03  max(m)=4.4451e-01
+2026-10-08 18:58:40,234 - INFO - Iteration 22/200 done in 2.3s  phi=3.5290e+07  alpha=3.1356e-10  model RMS err=0.2657 km/s
+2026-10-08 18:58:42,665 - INFO -   max|dm|=1.7605e-03  max(m)=4.4451e-01
+2026-10-08 18:58:42,738 - INFO - Iteration 23/200 done in 2.5s  phi=3.3030e+07  alpha=3.1799e-10  model RMS err=0.2628 km/s
+2026-10-08 18:58:44,824 - INFO -   max|dm|=1.7065e-03  max(m)=4.4451e-01
+2026-10-08 18:58:44,898 - INFO - Iteration 24/200 done in 2.2s  phi=3.0968e+07  alpha=3.2206e-10  model RMS err=0.2601 km/s
+2026-10-08 18:58:46,948 - INFO -   max|dm|=1.6729e-03  max(m)=4.4451e-01
+2026-10-08 18:58:47,021 - INFO - Iteration 25/200 done in 2.1s  phi=2.9083e+07  alpha=3.2580e-10  model RMS err=0.2575 km/s
+2026-10-08 18:58:49,092 - INFO -   max|dm|=1.6360e-03  max(m)=4.4451e-01
+2026-10-08 18:58:49,185 - INFO - Iteration 26/200 done in 2.2s  phi=2.7356e+07  alpha=3.2920e-10  model RMS err=0.2549 km/s
+2026-10-08 18:58:51,275 - INFO -   max|dm|=1.5964e-03  max(m)=4.4451e-01
+2026-10-08 18:58:51,371 - INFO - Iteration 27/200 done in 2.2s  phi=2.5772e+07  alpha=3.3227e-10  model RMS err=0.2525 km/s
+2026-10-08 18:58:53,432 - INFO -   max|dm|=1.5546e-03  max(m)=4.4451e-01
+2026-10-08 18:58:53,526 - INFO - Iteration 28/200 done in 2.2s  phi=2.4316e+07  alpha=3.3501e-10  model RMS err=0.2502 km/s
+2026-10-08 18:58:55,882 - INFO -   max|dm|=1.5113e-03  max(m)=4.4451e-01
+2026-10-08 18:58:55,976 - INFO - Iteration 29/200 done in 2.4s  phi=2.2975e+07  alpha=3.3747e-10  model RMS err=0.2479 km/s
+2026-10-08 18:58:58,218 - INFO -   max|dm|=1.4667e-03  max(m)=4.4451e-01
+2026-10-08 18:58:58,313 - INFO - Iteration 30/200 done in 2.3s  phi=2.1739e+07  alpha=3.3963e-10  model RMS err=0.2458 km/s
+2026-10-08 18:59:01,349 - INFO -   max|dm|=1.4215e-03  max(m)=4.4451e-01
+2026-10-08 18:59:01,443 - INFO - Iteration 31/200 done in 3.1s  phi=2.0597e+07  alpha=3.4153e-10  model RMS err=0.2437 km/s
+2026-10-08 18:59:04,483 - INFO -   max|dm|=1.3759e-03  max(m)=4.4451e-01
+2026-10-08 18:59:04,577 - INFO - Iteration 32/200 done in 3.1s  phi=1.9540e+07  alpha=3.4319e-10  model RMS err=0.2417 km/s
+2026-10-08 18:59:06,684 - INFO -   max|dm|=1.3304e-03  max(m)=4.4451e-01
+2026-10-08 18:59:06,779 - INFO - Iteration 33/200 done in 2.2s  phi=1.8560e+07  alpha=3.4460e-10  model RMS err=0.2398 km/s
+2026-10-08 18:59:08,865 - INFO -   max|dm|=1.2851e-03  max(m)=4.4451e-01
+2026-10-08 18:59:08,959 - INFO - Iteration 34/200 done in 2.2s  phi=1.7651e+07  alpha=3.4581e-10  model RMS err=0.2380 km/s
+2026-10-08 18:59:11,666 - INFO -   max|dm|=1.2404e-03  max(m)=4.4451e-01
+2026-10-08 18:59:11,767 - INFO - Iteration 35/200 done in 2.8s  phi=1.6806e+07  alpha=3.4685e-10  model RMS err=0.2362 km/s
+2026-10-08 18:59:13,782 - INFO -   max|dm|=1.1964e-03  max(m)=4.4451e-01
+2026-10-08 18:59:13,880 - INFO - Iteration 36/200 done in 2.1s  phi=1.6019e+07  alpha=3.4771e-10  model RMS err=0.2346 km/s
+2026-10-08 18:59:16,256 - INFO -   max|dm|=1.1532e-03  max(m)=4.4451e-01
+2026-10-08 18:59:16,350 - INFO - Iteration 37/200 done in 2.5s  phi=1.5285e+07  alpha=3.4840e-10  model RMS err=0.2329 km/s
+2026-10-08 18:59:18,793 - INFO -   max|dm|=1.1111e-03  max(m)=4.4451e-01
+2026-10-08 18:59:18,889 - INFO - Iteration 38/200 done in 2.5s  phi=1.4600e+07  alpha=3.4897e-10  model RMS err=0.2314 km/s
+2026-10-08 18:59:20,955 - INFO -   max|dm|=1.0699e-03  max(m)=4.4451e-01
+2026-10-08 18:59:21,049 - INFO - Iteration 39/200 done in 2.2s  phi=1.3959e+07  alpha=3.4939e-10  model RMS err=0.2299 km/s
+2026-10-08 18:59:23,149 - INFO -   max|dm|=1.0298e-03  max(m)=4.4451e-01
+2026-10-08 18:59:23,245 - INFO - Iteration 40/200 done in 2.2s  phi=1.3359e+07  alpha=3.4968e-10  model RMS err=0.2285 km/s
+2026-10-08 18:59:26,688 - INFO -   max|dm|=9.9855e-04  max(m)=4.4451e-01
+2026-10-08 18:59:26,783 - INFO - Iteration 41/200 done in 3.5s  phi=1.2797e+07  alpha=3.4987e-10  model RMS err=0.2271 km/s
+2026-10-08 18:59:29,223 - INFO -   max|dm|=9.8103e-04  max(m)=4.4451e-01
+2026-10-08 18:59:29,298 - INFO - Iteration 42/200 done in 2.5s  phi=1.2269e+07  alpha=3.4998e-10  model RMS err=0.2258 km/s
+2026-10-08 18:59:31,723 - INFO -   max|dm|=9.6359e-04  max(m)=4.4451e-01
+2026-10-08 18:59:31,801 - INFO - Iteration 43/200 done in 2.5s  phi=1.1773e+07  alpha=3.4996e-10  model RMS err=0.2245 km/s
+2026-10-08 18:59:34,246 - INFO -   max|dm|=9.4646e-04  max(m)=4.4451e-01
+2026-10-08 18:59:34,341 - INFO - Iteration 44/200 done in 2.5s  phi=1.1307e+07  alpha=3.4988e-10  model RMS err=0.2233 km/s
+2026-10-08 18:59:36,782 - INFO -   max|dm|=9.2953e-04  max(m)=4.4451e-01
+2026-10-08 18:59:36,877 - INFO - Iteration 45/200 done in 2.5s  phi=1.0868e+07  alpha=3.4969e-10  model RMS err=0.2221 km/s
+2026-10-08 18:59:40,320 - INFO -   max|dm|=9.1285e-04  max(m)=4.4451e-01
+2026-10-08 18:59:40,415 - INFO - Iteration 46/200 done in 3.5s  phi=1.0455e+07  alpha=3.4943e-10  model RMS err=0.2209 km/s
+2026-10-08 18:59:42,542 - INFO -   max|dm|=8.9646e-04  max(m)=4.4451e-01
+2026-10-08 18:59:42,637 - INFO - Iteration 47/200 done in 2.2s  phi=1.0064e+07  alpha=3.4912e-10  model RMS err=0.2198 km/s
+2026-10-08 18:59:44,646 - INFO -   max|dm|=8.8041e-04  max(m)=4.4451e-01
+2026-10-08 18:59:44,741 - INFO - Iteration 48/200 done in 2.1s  phi=9.6958e+06  alpha=3.4875e-10  model RMS err=0.2188 km/s
+2026-10-08 18:59:46,853 - INFO -   max|dm|=8.6460e-04  max(m)=4.4451e-01
+2026-10-08 18:59:46,948 - INFO - Iteration 49/200 done in 2.2s  phi=9.3475e+06  alpha=3.4832e-10  model RMS err=0.2178 km/s
+2026-10-08 18:59:49,141 - INFO -   max|dm|=8.4925e-04  max(m)=4.4451e-01
+2026-10-08 18:59:49,237 - INFO - Iteration 50/200 done in 2.3s  phi=9.0180e+06  alpha=3.4790e-10  model RMS err=0.2168 km/s
+2026-10-08 18:59:51,641 - INFO -   max|dm|=8.3406e-04  max(m)=4.4451e-01
+2026-10-08 18:59:51,849 - INFO - Iteration 51/200 done in 2.6s  phi=8.7059e+06  alpha=3.4739e-10  model RMS err=0.2158 km/s
+2026-10-08 18:59:53,973 - INFO -   max|dm|=8.1913e-04  max(m)=4.4451e-01
+2026-10-08 18:59:54,050 - INFO - Iteration 52/200 done in 2.2s  phi=8.4102e+06  alpha=3.4680e-10  model RMS err=0.2149 km/s
+2026-10-08 18:59:56,223 - INFO -   max|dm|=8.0457e-04  max(m)=4.4451e-01
+2026-10-08 18:59:56,319 - INFO - Iteration 53/200 done in 2.3s  phi=8.1298e+06  alpha=3.4621e-10  model RMS err=0.2140 km/s
+2026-10-08 18:59:58,437 - INFO -   max|dm|=7.9029e-04  max(m)=4.4451e-01
+2026-10-08 18:59:58,534 - INFO - Iteration 54/200 done in 2.2s  phi=7.8636e+06  alpha=3.4558e-10  model RMS err=0.2131 km/s
+2026-10-08 19:00:00,555 - INFO -   max|dm|=7.7632e-04  max(m)=4.4451e-01
+2026-10-08 19:00:00,652 - INFO - Iteration 55/200 done in 2.1s  phi=7.6107e+06  alpha=3.4492e-10  model RMS err=0.2123 km/s
+2026-10-08 19:00:02,795 - INFO -   max|dm|=7.6261e-04  max(m)=4.4451e-01
+2026-10-08 19:00:02,892 - INFO - Iteration 56/200 done in 2.2s  phi=7.3703e+06  alpha=3.4422e-10  model RMS err=0.2115 km/s
+2026-10-08 19:00:05,374 - INFO -   max|dm|=7.4934e-04  max(m)=4.4451e-01
+2026-10-08 19:00:05,473 - INFO - Iteration 57/200 done in 2.6s  phi=7.1416e+06  alpha=3.4354e-10  model RMS err=0.2107 km/s
+2026-10-08 19:00:07,742 - INFO -   max|dm|=7.3623e-04  max(m)=4.4451e-01
+2026-10-08 19:00:07,839 - INFO - Iteration 58/200 done in 2.4s  phi=6.9239e+06  alpha=3.4279e-10  model RMS err=0.2099 km/s
+2026-10-08 19:00:09,948 - INFO -   max|dm|=7.2352e-04  max(m)=4.4451e-01
+2026-10-08 19:00:10,046 - INFO - Iteration 59/200 done in 2.2s  phi=6.7164e+06  alpha=3.4207e-10  model RMS err=0.2092 km/s
+2026-10-08 19:00:13,043 - INFO -   max|dm|=7.1103e-04  max(m)=4.4451e-01
+2026-10-08 19:00:13,141 - INFO - Iteration 60/200 done in 3.1s  phi=6.5186e+06  alpha=3.4129e-10  model RMS err=0.2085 km/s
+2026-10-08 19:00:15,345 - INFO -   max|dm|=6.9866e-04  max(m)=4.4451e-01
+2026-10-08 19:00:15,441 - INFO - Iteration 61/200 done in 2.3s  phi=6.3299e+06  alpha=3.4042e-10  model RMS err=0.2078 km/s
+2026-10-08 19:00:17,465 - INFO -   max|dm|=6.8679e-04  max(m)=4.4451e-01
+2026-10-08 19:00:17,562 - INFO - Iteration 62/200 done in 2.1s  phi=6.1498e+06  alpha=3.3963e-10  model RMS err=0.2071 km/s
+2026-10-08 19:00:19,922 - INFO -   max|dm|=6.7517e-04  max(m)=4.4451e-01
+2026-10-08 19:00:20,019 - INFO - Iteration 63/200 done in 2.5s  phi=5.9778e+06  alpha=3.3883e-10  model RMS err=0.2065 km/s
+2026-10-08 19:00:21,994 - INFO -   max|dm|=6.6385e-04  max(m)=4.4451e-01
+2026-10-08 19:00:22,091 - INFO - Iteration 64/200 done in 2.1s  phi=5.8133e+06  alpha=3.3802e-10  model RMS err=0.2058 km/s
+2026-10-08 19:00:24,337 - INFO -   max|dm|=6.5280e-04  max(m)=4.4451e-01
+2026-10-08 19:00:24,434 - INFO - Iteration 65/200 done in 2.3s  phi=5.6560e+06  alpha=3.3723e-10  model RMS err=0.2052 km/s
+2026-10-08 19:00:26,563 - INFO -   max|dm|=6.4187e-04  max(m)=4.4451e-01
+2026-10-08 19:00:26,659 - INFO - Iteration 66/200 done in 2.2s  phi=5.5053e+06  alpha=3.3634e-10  model RMS err=0.2046 km/s
+2026-10-08 19:00:28,767 - INFO -   max|dm|=6.3125e-04  max(m)=4.4451e-01
+2026-10-08 19:00:28,865 - INFO - Iteration 67/200 done in 2.2s  phi=5.3611e+06  alpha=3.3547e-10  model RMS err=0.2040 km/s
+2026-10-08 19:00:31,098 - INFO -   max|dm|=6.2072e-04  max(m)=4.4451e-01
+2026-10-08 19:00:31,195 - INFO - Iteration 68/200 done in 2.3s  phi=5.2230e+06  alpha=3.3450e-10  model RMS err=0.2035 km/s
+2026-10-08 19:00:33,176 - INFO -   max|dm|=6.1082e-04  max(m)=4.4451e-01
+2026-10-08 19:00:33,275 - INFO - Iteration 69/200 done in 2.1s  phi=5.0905e+06  alpha=3.3375e-10  model RMS err=0.2029 km/s
+2026-10-08 19:00:35,267 - INFO -   max|dm|=6.0085e-04  max(m)=4.4451e-01
+2026-10-08 19:00:35,364 - INFO - Iteration 70/200 done in 2.1s  phi=4.9634e+06  alpha=3.3283e-10  model RMS err=0.2024 km/s
+2026-10-08 19:00:37,408 - INFO -   max|dm|=5.9125e-04  max(m)=4.4451e-01
+2026-10-08 19:00:37,506 - INFO - Iteration 71/200 done in 2.1s  phi=4.8414e+06  alpha=3.3197e-10  model RMS err=0.2018 km/s
+2026-10-08 19:00:39,588 - INFO -   max|dm|=5.8165e-04  max(m)=4.4451e-01
+2026-10-08 19:00:39,685 - INFO - Iteration 72/200 done in 2.2s  phi=4.7243e+06  alpha=3.3098e-10  model RMS err=0.2013 km/s
+2026-10-08 19:00:41,777 - INFO -   max|dm|=5.7246e-04  max(m)=4.4451e-01
+2026-10-08 19:00:41,875 - INFO - Iteration 73/200 done in 2.2s  phi=4.6118e+06  alpha=3.3010e-10  model RMS err=0.2008 km/s
+2026-10-08 19:00:44,234 - INFO -   max|dm|=5.6346e-04  max(m)=4.4451e-01
+2026-10-08 19:00:44,331 - INFO - Iteration 74/200 done in 2.5s  phi=4.5036e+06  alpha=3.2920e-10  model RMS err=0.2003 km/s
+2026-10-08 19:00:46,771 - INFO -   max|dm|=5.5458e-04  max(m)=4.4451e-01
+2026-10-08 19:00:46,874 - INFO - Iteration 75/200 done in 2.5s  phi=4.3996e+06  alpha=3.2826e-10  model RMS err=0.1998 km/s
+2026-10-08 19:00:49,617 - INFO -   max|dm|=5.4606e-04  max(m)=4.4451e-01
+2026-10-08 19:00:49,691 - INFO - Iteration 76/200 done in 2.8s  phi=4.2995e+06  alpha=3.2739e-10  model RMS err=0.1994 km/s
+2026-10-08 19:00:51,824 - INFO -   max|dm|=5.3759e-04  max(m)=4.4451e-01
+2026-10-08 19:00:51,922 - INFO - Iteration 77/200 done in 2.2s  phi=4.2031e+06  alpha=3.2644e-10  model RMS err=0.1989 km/s
+2026-10-08 19:00:54,353 - INFO -   max|dm|=5.2951e-04  max(m)=4.4451e-01
+2026-10-08 19:00:54,430 - INFO - Iteration 78/200 done in 2.5s  phi=4.1103e+06  alpha=3.2560e-10  model RMS err=0.1985 km/s
+2026-10-08 19:00:56,519 - INFO -   max|dm|=5.2137e-04  max(m)=4.4451e-01
+2026-10-08 19:00:56,594 - INFO - Iteration 79/200 done in 2.2s  phi=4.0208e+06  alpha=3.2461e-10  model RMS err=0.1980 km/s
+2026-10-08 19:00:58,692 - INFO -   max|dm|=5.1351e-04  max(m)=4.4451e-01
+2026-10-08 19:00:58,770 - INFO - Iteration 80/200 done in 2.2s  phi=3.9346e+06  alpha=3.2370e-10  model RMS err=0.1976 km/s
+2026-10-08 19:01:01,369 - INFO -   max|dm|=5.0592e-04  max(m)=4.4451e-01
+2026-10-08 19:01:01,446 - INFO - Iteration 81/200 done in 2.7s  phi=3.8514e+06  alpha=3.2281e-10  model RMS err=0.1972 km/s
+2026-10-08 19:01:03,889 - INFO -   max|dm|=4.9844e-04  max(m)=4.4451e-01
+2026-10-08 19:01:03,988 - INFO - Iteration 82/200 done in 2.5s  phi=3.7712e+06  alpha=3.2193e-10  model RMS err=0.1968 km/s
+2026-10-08 19:01:06,050 - INFO -   max|dm|=4.9113e-04  max(m)=4.4451e-01
+2026-10-08 19:01:06,125 - INFO - Iteration 83/200 done in 2.1s  phi=3.6937e+06  alpha=3.2102e-10  model RMS err=0.1964 km/s
+2026-10-08 19:01:08,555 - INFO -   max|dm|=4.8401e-04  max(m)=4.4451e-01
+2026-10-08 19:01:08,641 - INFO - Iteration 84/200 done in 2.5s  phi=3.6189e+06  alpha=3.2013e-10  model RMS err=0.1960 km/s
+2026-10-08 19:01:10,808 - INFO -   max|dm|=4.7690e-04  max(m)=4.4451e-01
+2026-10-08 19:01:10,886 - INFO - Iteration 85/200 done in 2.2s  phi=3.5466e+06  alpha=3.1915e-10  model RMS err=0.1956 km/s
+2026-10-08 19:01:12,994 - INFO -   max|dm|=4.7002e-04  max(m)=4.4451e-01
+2026-10-08 19:01:13,071 - INFO - Iteration 86/200 done in 2.2s  phi=3.4767e+06  alpha=3.1822e-10  model RMS err=0.1953 km/s
+2026-10-08 19:01:15,122 - INFO -   max|dm|=4.6323e-04  max(m)=4.4451e-01
+2026-10-08 19:01:15,197 - INFO - Iteration 87/200 done in 2.1s  phi=3.4092e+06  alpha=3.1726e-10  model RMS err=0.1949 km/s
+2026-10-08 19:01:17,260 - INFO -   max|dm|=4.5665e-04  max(m)=4.4451e-01
+2026-10-08 19:01:17,338 - INFO - Iteration 88/200 done in 2.1s  phi=3.3439e+06  alpha=3.1633e-10  model RMS err=0.1945 km/s
+2026-10-08 19:01:19,768 - INFO -   max|dm|=4.5031e-04  max(m)=4.4451e-01
+2026-10-08 19:01:19,843 - INFO - Iteration 89/200 done in 2.5s  phi=3.2807e+06  alpha=3.1548e-10  model RMS err=0.1942 km/s
+2026-10-08 19:01:21,811 - INFO -   max|dm|=4.4389e-04  max(m)=4.4451e-01
+2026-10-08 19:01:21,887 - INFO - Iteration 90/200 done in 2.0s  phi=3.2195e+06  alpha=3.1447e-10  model RMS err=0.1939 km/s
+2026-10-08 19:01:24,308 - INFO -   max|dm|=4.3769e-04  max(m)=4.4451e-01
+2026-10-08 19:01:24,384 - INFO - Iteration 91/200 done in 2.5s  phi=3.1602e+06  alpha=3.1352e-10  model RMS err=0.1935 km/s
+2026-10-08 19:01:26,809 - INFO -   max|dm|=4.3172e-04  max(m)=4.4451e-01
+2026-10-08 19:01:26,884 - INFO - Iteration 92/200 done in 2.5s  phi=3.1029e+06  alpha=3.1265e-10  model RMS err=0.1932 km/s
+2026-10-08 19:01:29,064 - INFO -   max|dm|=4.2600e-04  max(m)=4.4451e-01
+2026-10-08 19:01:29,159 - INFO - Iteration 93/200 done in 2.3s  phi=3.0473e+06  alpha=3.1188e-10  model RMS err=0.1929 km/s
+2026-10-08 19:01:31,264 - INFO -   max|dm|=4.2023e-04  max(m)=4.4451e-01
+2026-10-08 19:01:31,363 - INFO - Iteration 94/200 done in 2.2s  phi=2.9934e+06  alpha=3.1095e-10  model RMS err=0.1926 km/s
+2026-10-08 19:01:33,821 - INFO -   max|dm|=4.1460e-04  max(m)=4.4451e-01
+2026-10-08 19:01:33,919 - INFO - Iteration 95/200 done in 2.6s  phi=2.9411e+06  alpha=3.1008e-10  model RMS err=0.1922 km/s
+2026-10-08 19:01:36,365 - INFO -   max|dm|=4.0888e-04  max(m)=4.4451e-01
+2026-10-08 19:01:36,462 - INFO - Iteration 96/200 done in 2.5s  phi=2.8904e+06  alpha=3.0906e-10  model RMS err=0.1919 km/s
+2026-10-08 19:01:38,819 - INFO -   max|dm|=4.0346e-04  max(m)=4.4451e-01
+2026-10-08 19:01:38,917 - INFO - Iteration 97/200 done in 2.5s  phi=2.8412e+06  alpha=3.0817e-10  model RMS err=0.1916 km/s
+2026-10-08 19:01:41,041 - INFO -   max|dm|=3.9821e-04  max(m)=4.4451e-01
+2026-10-08 19:01:41,139 - INFO - Iteration 98/200 done in 2.2s  phi=2.7934e+06  alpha=3.0731e-10  model RMS err=0.1913 km/s
+2026-10-08 19:01:43,313 - INFO -   max|dm|=3.9306e-04  max(m)=4.4451e-01
+2026-10-08 19:01:43,411 - INFO - Iteration 99/200 done in 2.3s  phi=2.7471e+06  alpha=3.0647e-10  model RMS err=0.1911 km/s
+2026-10-08 19:01:45,503 - INFO -   max|dm|=3.8786e-04  max(m)=4.4451e-01
+2026-10-08 19:01:45,601 - INFO - Iteration 100/200 done in 2.2s  phi=2.7020e+06  alpha=3.0551e-10  model RMS err=0.1908 km/s
+2026-10-08 19:01:47,605 - INFO -   max|dm|=3.8299e-04  max(m)=4.4451e-01
+2026-10-08 19:01:47,702 - INFO - Iteration 101/200 done in 2.1s  phi=2.6583e+06  alpha=3.0472e-10  model RMS err=0.1905 km/s
+2026-10-08 19:01:50,056 - INFO -   max|dm|=3.7793e-04  max(m)=4.4451e-01
+2026-10-08 19:01:50,134 - INFO - Iteration 102/200 done in 2.4s  phi=2.6158e+06  alpha=3.0371e-10  model RMS err=0.1902 km/s
+2026-10-08 19:01:52,128 - INFO -   max|dm|=3.7318e-04  max(m)=4.4451e-01
+2026-10-08 19:01:52,220 - INFO - Iteration 103/200 done in 2.1s  phi=2.5745e+06  alpha=3.0285e-10  model RMS err=0.1899 km/s
+2026-10-08 19:01:54,664 - INFO -   max|dm|=3.6850e-04  max(m)=4.4451e-01
+2026-10-08 19:01:54,761 - INFO - Iteration 104/200 done in 2.5s  phi=2.5343e+06  alpha=3.0200e-10  model RMS err=0.1897 km/s
+2026-10-08 19:01:56,835 - INFO -   max|dm|=3.6381e-04  max(m)=4.4451e-01
+2026-10-08 19:01:56,934 - INFO - Iteration 105/200 done in 2.2s  phi=2.4952e+06  alpha=3.0107e-10  model RMS err=0.1894 km/s
+2026-10-08 19:01:59,116 - INFO -   max|dm|=3.5942e-04  max(m)=4.4451e-01
+2026-10-08 19:01:59,214 - INFO - Iteration 106/200 done in 2.3s  phi=2.4572e+06  alpha=3.0029e-10  model RMS err=0.1892 km/s
+2026-10-08 19:02:01,416 - INFO -   max|dm|=3.5496e-04  max(m)=4.4451e-01
+2026-10-08 19:02:01,492 - INFO - Iteration 107/200 done in 2.3s  phi=2.4202e+06  alpha=2.9941e-10  model RMS err=0.1889 km/s
+2026-10-08 19:02:03,569 - INFO -   max|dm|=3.5066e-04  max(m)=4.4451e-01
+2026-10-08 19:02:03,647 - INFO - Iteration 108/200 done in 2.2s  phi=2.3841e+06  alpha=2.9859e-10  model RMS err=0.1887 km/s
+2026-10-08 19:02:05,630 - INFO -   max|dm|=3.4620e-04  max(m)=4.4451e-01
+2026-10-08 19:02:05,706 - INFO - Iteration 109/200 done in 2.1s  phi=2.3491e+06  alpha=2.9757e-10  model RMS err=0.1884 km/s
+2026-10-08 19:02:07,778 - INFO -   max|dm|=3.4219e-04  max(m)=4.4451e-01
+2026-10-08 19:02:07,856 - INFO - Iteration 110/200 done in 2.1s  phi=2.3149e+06  alpha=2.9686e-10  model RMS err=0.1882 km/s
+2026-10-08 19:02:09,984 - INFO -   max|dm|=3.3810e-04  max(m)=4.4451e-01
+2026-10-08 19:02:10,082 - INFO - Iteration 111/200 done in 2.2s  phi=2.2816e+06  alpha=2.9599e-10  model RMS err=0.1879 km/s
+2026-10-08 19:02:12,184 - INFO -   max|dm|=3.3395e-04  max(m)=4.4451e-01
+2026-10-08 19:02:12,281 - INFO - Iteration 112/200 done in 2.2s  phi=2.2492e+06  alpha=2.9507e-10  model RMS err=0.1877 km/s
+2026-10-08 19:02:14,397 - INFO -   max|dm|=3.3010e-04  max(m)=4.4451e-01
+2026-10-08 19:02:14,707 - INFO - Iteration 113/200 done in 2.4s  phi=2.2176e+06  alpha=2.9430e-10  model RMS err=0.1875 km/s
+2026-10-08 19:02:16,782 - INFO -   max|dm|=3.2627e-04  max(m)=4.4451e-01
+2026-10-08 19:02:16,881 - INFO - Iteration 114/200 done in 2.2s  phi=2.1868e+06  alpha=2.9349e-10  model RMS err=0.1873 km/s
+2026-10-08 19:02:18,989 - INFO -   max|dm|=3.2244e-04  max(m)=4.4451e-01
+2026-10-08 19:02:19,088 - INFO - Iteration 115/200 done in 2.2s  phi=2.1568e+06  alpha=2.9264e-10  model RMS err=0.1870 km/s
+2026-10-08 19:02:21,208 - INFO -   max|dm|=3.1855e-04  max(m)=4.4451e-01
+2026-10-08 19:02:21,306 - INFO - Iteration 116/200 done in 2.2s  phi=2.1274e+06  alpha=2.9165e-10  model RMS err=0.1868 km/s
+2026-10-08 19:02:23,418 - INFO -   max|dm|=3.1487e-04  max(m)=4.4451e-01
+2026-10-08 19:02:23,517 - INFO - Iteration 117/200 done in 2.2s  phi=2.0989e+06  alpha=2.9081e-10  model RMS err=0.1866 km/s
+2026-10-08 19:02:25,967 - INFO -   max|dm|=3.1139e-04  max(m)=4.4451e-01
+2026-10-08 19:02:26,069 - INFO - Iteration 118/200 done in 2.6s  phi=2.0710e+06  alpha=2.9011e-10  model RMS err=0.1864 km/s
+2026-10-08 19:02:28,149 - INFO -   max|dm|=3.0749e-04  max(m)=4.4451e-01
+2026-10-08 19:02:28,249 - INFO - Iteration 119/200 done in 2.2s  phi=2.0438e+06  alpha=2.8893e-10  model RMS err=0.1862 km/s
+2026-10-08 19:02:30,559 - INFO -   max|dm|=3.0441e-04  max(m)=4.4451e-01
+2026-10-08 19:02:30,658 - INFO - Iteration 120/200 done in 2.4s  phi=2.0172e+06  alpha=2.8847e-10  model RMS err=0.1860 km/s
+2026-10-08 19:02:32,752 - INFO -   max|dm|=3.0104e-04  max(m)=4.4451e-01
+2026-10-08 19:02:32,853 - INFO - Iteration 121/200 done in 2.2s  phi=1.9913e+06  alpha=2.8771e-10  model RMS err=0.1858 km/s
+2026-10-08 19:02:34,928 - INFO -   max|dm|=2.9747e-04  max(m)=4.4451e-01
+2026-10-08 19:02:35,004 - INFO - Iteration 122/200 done in 2.2s  phi=1.9659e+06  alpha=2.8670e-10  model RMS err=0.1856 km/s
+2026-10-08 19:02:37,049 - INFO -   max|dm|=2.9428e-04  max(m)=4.4451e-01
+2026-10-08 19:02:37,125 - INFO - Iteration 123/200 done in 2.1s  phi=1.9412e+06  alpha=2.8596e-10  model RMS err=0.1854 km/s
+2026-10-08 19:02:40,073 - INFO -   max|dm|=2.9097e-04  max(m)=4.4451e-01
+2026-10-08 19:02:40,173 - INFO - Iteration 124/200 done in 3.0s  phi=1.9170e+06  alpha=2.8508e-10  model RMS err=0.1852 km/s
+2026-10-08 19:02:42,619 - INFO -   max|dm|=2.8780e-04  max(m)=4.4451e-01
+2026-10-08 19:02:42,721 - INFO - Iteration 125/200 done in 2.5s  phi=1.8933e+06  alpha=2.8431e-10  model RMS err=0.1850 km/s
+2026-10-08 19:02:44,806 - INFO -   max|dm|=2.8462e-04  max(m)=4.4451e-01
+2026-10-08 19:02:44,904 - INFO - Iteration 126/200 done in 2.2s  phi=1.8702e+06  alpha=2.8344e-10  model RMS err=0.1848 km/s
+2026-10-08 19:02:46,993 - INFO -   max|dm|=2.8152e-04  max(m)=4.4451e-01
+2026-10-08 19:02:47,092 - INFO - Iteration 127/200 done in 2.2s  phi=1.8477e+06  alpha=2.8263e-10  model RMS err=0.1846 km/s
+2026-10-08 19:02:49,163 - INFO -   max|dm|=2.7854e-04  max(m)=4.4451e-01
+2026-10-08 19:02:49,260 - INFO - Iteration 128/200 done in 2.2s  phi=1.8256e+06  alpha=2.8187e-10  model RMS err=0.1844 km/s
+2026-10-08 19:02:51,561 - INFO -   max|dm|=2.7550e-04  max(m)=4.4451e-01
+2026-10-08 19:02:51,660 - INFO - Iteration 129/200 done in 2.4s  phi=1.8040e+06  alpha=2.8101e-10  model RMS err=0.1842 km/s
+2026-10-08 19:02:53,754 - INFO -   max|dm|=2.7259e-04  max(m)=4.4451e-01
+2026-10-08 19:02:53,855 - INFO - Iteration 130/200 done in 2.2s  phi=1.7829e+06  alpha=2.8023e-10  model RMS err=0.1840 km/s
+2026-10-08 19:02:55,934 - INFO -   max|dm|=2.6967e-04  max(m)=4.4451e-01
+2026-10-08 19:02:56,032 - INFO - Iteration 131/200 done in 2.2s  phi=1.7622e+06  alpha=2.7939e-10  model RMS err=0.1838 km/s
+2026-10-08 19:02:58,480 - INFO -   max|dm|=2.6693e-04  max(m)=4.4451e-01
+2026-10-08 19:02:58,580 - INFO - Iteration 132/200 done in 2.5s  phi=1.7420e+06  alpha=2.7870e-10  model RMS err=0.1837 km/s
+2026-10-08 19:03:01,014 - INFO -   max|dm|=2.6418e-04  max(m)=4.4451e-01
+2026-10-08 19:03:01,091 - INFO - Iteration 133/200 done in 2.5s  phi=1.7222e+06  alpha=2.7793e-10  model RMS err=0.1835 km/s
+2026-10-08 19:03:03,154 - INFO -   max|dm|=2.6148e-04  max(m)=4.4451e-01
+2026-10-08 19:03:03,231 - INFO - Iteration 134/200 done in 2.1s  phi=1.7028e+06  alpha=2.7721e-10  model RMS err=0.1833 km/s
+2026-10-08 19:03:05,325 - INFO -   max|dm|=2.5876e-04  max(m)=4.4451e-01
+2026-10-08 19:03:05,402 - INFO - Iteration 135/200 done in 2.2s  phi=1.6839e+06  alpha=2.7639e-10  model RMS err=0.1831 km/s
+2026-10-08 19:03:07,579 - INFO -   max|dm|=2.5600e-04  max(m)=4.4451e-01
+2026-10-08 19:03:07,654 - INFO - Iteration 136/200 done in 2.3s  phi=1.6653e+06  alpha=2.7552e-10  model RMS err=0.1830 km/s
+2026-10-08 19:03:10,080 - INFO -   max|dm|=2.5343e-04  max(m)=4.4451e-01
+2026-10-08 19:03:10,159 - INFO - Iteration 137/200 done in 2.5s  phi=1.6471e+06  alpha=2.7478e-10  model RMS err=0.1828 km/s
+2026-10-08 19:03:12,482 - INFO -   max|dm|=2.5105e-04  max(m)=4.4451e-01
+2026-10-08 19:03:12,564 - INFO - Iteration 138/200 done in 2.4s  phi=1.6293e+06  alpha=2.7422e-10  model RMS err=0.1826 km/s
+2026-10-08 19:03:14,725 - INFO -   max|dm|=2.4831e-04  max(m)=4.4451e-01
+2026-10-08 19:03:14,801 - INFO - Iteration 139/200 done in 2.2s  phi=1.6118e+06  alpha=2.7320e-10  model RMS err=0.1825 km/s
+2026-10-08 19:03:16,877 - INFO -   max|dm|=2.4591e-04  max(m)=4.4451e-01
+2026-10-08 19:03:16,953 - INFO - Iteration 140/200 done in 2.2s  phi=1.5947e+06  alpha=2.7254e-10  model RMS err=0.1823 km/s
+2026-10-08 19:03:19,044 - INFO -   max|dm|=2.4344e-04  max(m)=4.4451e-01
+2026-10-08 19:03:19,120 - INFO - Iteration 141/200 done in 2.2s  phi=1.5780e+06  alpha=2.7176e-10  model RMS err=0.1822 km/s
+2026-10-08 19:03:21,556 - INFO -   max|dm|=2.4108e-04  max(m)=4.4451e-01
+2026-10-08 19:03:21,632 - INFO - Iteration 142/200 done in 2.5s  phi=1.5616e+06  alpha=2.7108e-10  model RMS err=0.1820 km/s
+2026-10-08 19:03:23,644 - INFO -   max|dm|=2.3868e-04  max(m)=4.4451e-01
+2026-10-08 19:03:23,743 - INFO - Iteration 143/200 done in 2.1s  phi=1.5454e+06  alpha=2.7028e-10  model RMS err=0.1819 km/s
+2026-10-08 19:03:26,190 - INFO -   max|dm|=2.3640e-04  max(m)=4.4451e-01
+2026-10-08 19:03:26,289 - INFO - Iteration 144/200 done in 2.5s  phi=1.5297e+06  alpha=2.6960e-10  model RMS err=0.1817 km/s
+2026-10-08 19:03:28,394 - INFO -   max|dm|=2.3418e-04  max(m)=4.4451e-01
+2026-10-08 19:03:28,473 - INFO - Iteration 145/200 done in 2.2s  phi=1.5142e+06  alpha=2.6893e-10  model RMS err=0.1815 km/s
+2026-10-08 19:03:30,555 - INFO -   max|dm|=2.3177e-04  max(m)=4.4451e-01
+2026-10-08 19:03:30,631 - INFO - Iteration 146/200 done in 2.2s  phi=1.4990e+06  alpha=2.6803e-10  model RMS err=0.1814 km/s
+2026-10-08 19:03:33,066 - INFO -   max|dm|=2.2971e-04  max(m)=4.4451e-01
+2026-10-08 19:03:33,146 - INFO - Iteration 147/200 done in 2.5s  phi=1.4841e+06  alpha=2.6751e-10  model RMS err=0.1812 km/s
+2026-10-08 19:03:35,497 - INFO -   max|dm|=2.2738e-04  max(m)=4.4451e-01
+2026-10-08 19:03:35,577 - INFO - Iteration 148/200 done in 2.4s  phi=1.4695e+06  alpha=2.6660e-10  model RMS err=0.1811 km/s
+2026-10-08 19:03:37,747 - INFO -   max|dm|=2.2538e-04  max(m)=4.4451e-01
+2026-10-08 19:03:37,825 - INFO - Iteration 149/200 done in 2.2s  phi=1.4551e+06  alpha=2.6606e-10  model RMS err=0.1810 km/s
+2026-10-08 19:03:39,876 - INFO -   max|dm|=2.2310e-04  max(m)=4.4451e-01
+2026-10-08 19:03:39,952 - INFO - Iteration 150/200 done in 2.1s  phi=1.4411e+06  alpha=2.6518e-10  model RMS err=0.1808 km/s
+2026-10-08 19:03:42,294 - INFO -   max|dm|=2.2094e-04  max(m)=4.4451e-01
+2026-10-08 19:03:42,370 - INFO - Iteration 151/200 done in 2.4s  phi=1.4273e+06  alpha=2.6438e-10  model RMS err=0.1807 km/s
+2026-10-08 19:03:44,648 - INFO -   max|dm|=2.1895e-04  max(m)=4.4451e-01
+2026-10-08 19:03:44,724 - INFO - Iteration 152/200 done in 2.4s  phi=1.4137e+06  alpha=2.6374e-10  model RMS err=0.1805 km/s
+2026-10-08 19:03:47,103 - INFO -   max|dm|=2.1704e-04  max(m)=4.4451e-01
+2026-10-08 19:03:47,181 - INFO - Iteration 153/200 done in 2.5s  phi=1.4004e+06  alpha=2.6315e-10  model RMS err=0.1804 km/s
+2026-10-08 19:03:49,530 - INFO -   max|dm|=2.1493e-04  max(m)=4.4451e-01
+2026-10-08 19:03:49,631 - INFO - Iteration 154/200 done in 2.4s  phi=1.3873e+06  alpha=2.6234e-10  model RMS err=0.1803 km/s
+2026-10-08 19:03:51,815 - INFO -   max|dm|=2.1292e-04  max(m)=4.4451e-01
+2026-10-08 19:03:51,916 - INFO - Iteration 155/200 done in 2.3s  phi=1.3745e+06  alpha=2.6160e-10  model RMS err=0.1801 km/s
+2026-10-08 19:03:54,358 - INFO -   max|dm|=2.1106e-04  max(m)=4.4451e-01
+2026-10-08 19:03:54,436 - INFO - Iteration 156/200 done in 2.5s  phi=1.3619e+06  alpha=2.6100e-10  model RMS err=0.1800 km/s
+2026-10-08 19:03:56,505 - INFO -   max|dm|=2.0916e-04  max(m)=4.4451e-01
+2026-10-08 19:03:56,581 - INFO - Iteration 157/200 done in 2.1s  phi=1.3496e+06  alpha=2.6032e-10  model RMS err=0.1798 km/s
+2026-10-08 19:03:58,598 - INFO -   max|dm|=2.0718e-04  max(m)=4.4468e-01
+2026-10-08 19:03:58,675 - INFO - Iteration 158/200 done in 2.1s  phi=1.3374e+06  alpha=2.5950e-10  model RMS err=0.1797 km/s
+2026-10-08 19:04:02,107 - INFO -   max|dm|=2.0529e-04  max(m)=4.4489e-01
+2026-10-08 19:04:02,183 - INFO - Iteration 159/200 done in 3.5s  phi=1.3255e+06  alpha=2.5880e-10  model RMS err=0.1796 km/s
+2026-10-08 19:04:04,249 - INFO -   max|dm|=2.0365e-04  max(m)=4.4510e-01
+2026-10-08 19:04:04,327 - INFO - Iteration 160/200 done in 2.1s  phi=1.3137e+06  alpha=2.5835e-10  model RMS err=0.1795 km/s
+2026-10-08 19:04:07,177 - INFO -   max|dm|=2.0179e-04  max(m)=4.4530e-01
+2026-10-08 19:04:07,254 - INFO - Iteration 161/200 done in 2.9s  phi=1.3022e+06  alpha=2.5760e-10  model RMS err=0.1793 km/s
+2026-10-08 19:04:10,684 - INFO -   max|dm|=2.0010e-04  max(m)=4.4550e-01
+2026-10-08 19:04:10,760 - INFO - Iteration 162/200 done in 3.5s  phi=1.2909e+06  alpha=2.5706e-10  model RMS err=0.1792 km/s
+2026-10-08 19:04:13,487 - INFO -   max|dm|=1.9821e-04  max(m)=4.4570e-01
+2026-10-08 19:04:13,563 - INFO - Iteration 163/200 done in 2.8s  phi=1.2797e+06  alpha=2.5620e-10  model RMS err=0.1791 km/s
+2026-10-08 19:04:15,790 - INFO -   max|dm|=1.9648e-04  max(m)=4.4590e-01
+2026-10-08 19:04:15,869 - INFO - Iteration 164/200 done in 2.3s  phi=1.2688e+06  alpha=2.5553e-10  model RMS err=0.1789 km/s
+2026-10-08 19:04:18,088 - INFO -   max|dm|=1.9497e-04  max(m)=4.4610e-01
+2026-10-08 19:04:18,165 - INFO - Iteration 165/200 done in 2.3s  phi=1.2580e+06  alpha=2.5513e-10  model RMS err=0.1788 km/s
+2026-10-08 19:04:20,596 - INFO -   max|dm|=1.9314e-04  max(m)=4.4629e-01
+2026-10-08 19:04:20,673 - INFO - Iteration 166/200 done in 2.5s  phi=1.2474e+06  alpha=2.5426e-10  model RMS err=0.1787 km/s
+2026-10-08 19:04:22,777 - INFO -   max|dm|=1.9151e-04  max(m)=4.4648e-01
+2026-10-08 19:04:22,876 - INFO - Iteration 167/200 done in 2.2s  phi=1.2370e+06  alpha=2.5364e-10  model RMS err=0.1786 km/s
+2026-10-08 19:04:25,331 - INFO -   max|dm|=1.8983e-04  max(m)=4.4668e-01
+2026-10-08 19:04:25,431 - INFO - Iteration 168/200 done in 2.6s  phi=1.2268e+06  alpha=2.5294e-10  model RMS err=0.1785 km/s
+2026-10-08 19:04:27,528 - INFO -   max|dm|=1.8818e-04  max(m)=4.4687e-01
+2026-10-08 19:04:27,626 - INFO - Iteration 169/200 done in 2.2s  phi=1.2167e+06  alpha=2.5223e-10  model RMS err=0.1783 km/s
+2026-10-08 19:04:29,714 - INFO -   max|dm|=1.8656e-04  max(m)=4.4705e-01
+2026-10-08 19:04:29,814 - INFO - Iteration 170/200 done in 2.2s  phi=1.2068e+06  alpha=2.5155e-10  model RMS err=0.1782 km/s
+2026-10-08 19:04:31,895 - INFO -   max|dm|=1.8509e-04  max(m)=4.4724e-01
+2026-10-08 19:04:31,994 - INFO - Iteration 171/200 done in 2.2s  phi=1.1971e+06  alpha=2.5104e-10  model RMS err=0.1781 km/s
+2026-10-08 19:04:34,075 - INFO -   max|dm|=1.8351e-04  max(m)=4.4742e-01
+2026-10-08 19:04:34,176 - INFO - Iteration 172/200 done in 2.2s  phi=1.1875e+06  alpha=2.5038e-10  model RMS err=0.1780 km/s
+2026-10-08 19:04:36,621 - INFO -   max|dm|=1.8212e-04  max(m)=4.4761e-01
+2026-10-08 19:04:36,720 - INFO - Iteration 173/200 done in 2.5s  phi=1.1780e+06  alpha=2.4989e-10  model RMS err=0.1779 km/s
+2026-10-08 19:04:39,423 - INFO -   max|dm|=1.8052e-04  max(m)=4.4779e-01
+2026-10-08 19:04:39,521 - INFO - Iteration 174/200 done in 2.8s  phi=1.1687e+06  alpha=2.4915e-10  model RMS err=0.1778 km/s
+2026-10-08 19:04:41,884 - INFO -   max|dm|=1.7925e-04  max(m)=4.4797e-01
+2026-10-08 19:04:41,971 - INFO - Iteration 175/200 done in 2.4s  phi=1.1596e+06  alpha=2.4884e-10  model RMS err=0.1776 km/s
+2026-10-08 19:04:44,022 - INFO -   max|dm|=1.7750e-04  max(m)=4.4815e-01
+2026-10-08 19:04:44,099 - INFO - Iteration 176/200 done in 2.1s  phi=1.1506e+06  alpha=2.4779e-10  model RMS err=0.1775 km/s
+2026-10-08 19:04:46,010 - INFO -   max|dm|=1.7611e-04  max(m)=4.4833e-01
+2026-10-08 19:04:46,084 - INFO - Iteration 177/200 done in 2.0s  phi=1.1417e+06  alpha=2.4727e-10  model RMS err=0.1774 km/s
+2026-10-08 19:04:48,431 - INFO -   max|dm|=1.7458e-04  max(m)=4.4850e-01
+2026-10-08 19:04:48,506 - INFO - Iteration 178/200 done in 2.4s  phi=1.1330e+06  alpha=2.4649e-10  model RMS err=0.1773 km/s
+2026-10-08 19:04:50,940 - INFO -   max|dm|=1.7323e-04  max(m)=4.4868e-01
+2026-10-08 19:04:51,018 - INFO - Iteration 179/200 done in 2.5s  phi=1.1244e+06  alpha=2.4596e-10  model RMS err=0.1772 km/s
+2026-10-08 19:04:53,360 - INFO -   max|dm|=1.7201e-04  max(m)=4.4885e-01
+2026-10-08 19:04:53,439 - INFO - Iteration 180/200 done in 2.4s  phi=1.1160e+06  alpha=2.4559e-10  model RMS err=0.1771 km/s
+2026-10-08 19:04:55,886 - INFO -   max|dm|=1.7037e-04  max(m)=4.4902e-01
+2026-10-08 19:04:55,984 - INFO - Iteration 181/200 done in 2.5s  phi=1.1077e+06  alpha=2.4461e-10  model RMS err=0.1770 km/s
+2026-10-08 19:04:58,021 - INFO -   max|dm|=1.6926e-04  max(m)=4.4919e-01
+2026-10-08 19:04:58,096 - INFO - Iteration 182/200 done in 2.1s  phi=1.0995e+06  alpha=2.4433e-10  model RMS err=0.1769 km/s
+2026-10-08 19:05:00,140 - INFO -   max|dm|=1.6787e-04  max(m)=4.4936e-01
+2026-10-08 19:05:00,215 - INFO - Iteration 183/200 done in 2.1s  phi=1.0914e+06  alpha=2.4366e-10  model RMS err=0.1768 km/s
+2026-10-08 19:05:03,647 - INFO -   max|dm|=1.6645e-04  max(m)=4.4953e-01
+2026-10-08 19:05:03,723 - INFO - Iteration 184/200 done in 3.5s  phi=1.0834e+06  alpha=2.4292e-10  model RMS err=0.1767 km/s
+2026-10-08 19:05:05,686 - INFO -   max|dm|=1.6508e-04  max(m)=4.4970e-01
+2026-10-08 19:05:05,763 - INFO - Iteration 185/200 done in 2.0s  phi=1.0756e+06  alpha=2.4222e-10  model RMS err=0.1766 km/s
+2026-10-08 19:05:07,729 - INFO -   max|dm|=1.6404e-04  max(m)=4.4986e-01
+2026-10-08 19:05:07,804 - INFO - Iteration 186/200 done in 2.0s  phi=1.0679e+06  alpha=2.4200e-10  model RMS err=0.1765 km/s
+2026-10-08 19:05:10,000 - INFO -   max|dm|=1.6274e-04  max(m)=4.5003e-01
+2026-10-08 19:05:10,076 - INFO - Iteration 187/200 done in 2.3s  phi=1.0602e+06  alpha=2.4139e-10  model RMS err=0.1764 km/s
+2026-10-08 19:05:12,134 - INFO -   max|dm|=1.6141e-04  max(m)=4.5019e-01
+2026-10-08 19:05:12,212 - INFO - Iteration 188/200 done in 2.1s  phi=1.0527e+06  alpha=2.4069e-10  model RMS err=0.1763 km/s
+2026-10-08 19:05:14,555 - INFO -   max|dm|=1.6027e-04  max(m)=4.5035e-01
+2026-10-08 19:05:14,633 - INFO - Iteration 189/200 done in 2.4s  phi=1.0453e+06  alpha=2.4025e-10  model RMS err=0.1762 km/s
+2026-10-08 19:05:16,849 - INFO -   max|dm|=1.5898e-04  max(m)=4.5051e-01
+2026-10-08 19:05:16,949 - INFO - Iteration 190/200 done in 2.3s  phi=1.0381e+06  alpha=2.3956e-10  model RMS err=0.1761 km/s
+2026-10-08 19:05:19,052 - INFO -   max|dm|=1.5771e-04  max(m)=4.5067e-01
+2026-10-08 19:05:19,152 - INFO - Iteration 191/200 done in 2.2s  phi=1.0309e+06  alpha=2.3890e-10  model RMS err=0.1760 km/s
+2026-10-08 19:05:21,248 - INFO -   max|dm|=1.5665e-04  max(m)=4.5083e-01
+2026-10-08 19:05:21,347 - INFO - Iteration 192/200 done in 2.2s  phi=1.0238e+06  alpha=2.3852e-10  model RMS err=0.1759 km/s
+2026-10-08 19:05:23,415 - INFO -   max|dm|=1.5554e-04  max(m)=4.5098e-01
+2026-10-08 19:05:23,513 - INFO - Iteration 193/200 done in 2.2s  phi=1.0168e+06  alpha=2.3806e-10  model RMS err=0.1758 km/s
+2026-10-08 19:05:25,524 - INFO -   max|dm|=1.5433e-04  max(m)=4.5114e-01
+2026-10-08 19:05:25,632 - INFO - Iteration 194/200 done in 2.1s  phi=1.0099e+06  alpha=2.3742e-10  model RMS err=0.1757 km/s
+2026-10-08 19:05:27,705 - INFO -   max|dm|=1.5312e-04  max(m)=4.5129e-01
+2026-10-08 19:05:27,804 - INFO - Iteration 195/200 done in 2.2s  phi=1.0031e+06  alpha=2.3678e-10  model RMS err=0.1756 km/s
+2026-10-08 19:05:30,052 - INFO -   max|dm|=1.5201e-04  max(m)=4.5145e-01
+2026-10-08 19:05:30,137 - INFO - Iteration 196/200 done in 2.3s  phi=9.9643e+05  alpha=2.3623e-10  model RMS err=0.1755 km/s
+2026-10-08 19:05:32,193 - INFO -   max|dm|=1.5087e-04  max(m)=4.5160e-01
+2026-10-08 19:05:32,269 - INFO - Iteration 197/200 done in 2.1s  phi=9.8983e+05  alpha=2.3565e-10  model RMS err=0.1754 km/s
+2026-10-08 19:05:34,337 - INFO -   max|dm|=1.4967e-04  max(m)=4.5175e-01
+2026-10-08 19:05:34,415 - INFO - Iteration 198/200 done in 2.1s  phi=9.8332e+05  alpha=2.3497e-10  model RMS err=0.1753 km/s
+2026-10-08 19:05:36,400 - INFO -   max|dm|=1.4870e-04  max(m)=4.5190e-01
+2026-10-08 19:05:36,477 - INFO - Iteration 199/200 done in 2.1s  phi=9.7690e+05  alpha=2.3460e-10  model RMS err=0.1752 km/s
+2026-10-08 19:05:38,515 - INFO -   max|dm|=1.4766e-04  max(m)=4.5205e-01
+2026-10-08 19:05:38,592 - INFO - Iteration 200/200 done in 2.1s  phi=9.7056e+05  alpha=2.3416e-10  model RMS err=0.1751 km/s
+2026-10-08 19:05:38,593 - INFO - Extended-space FWI finished in 471.3s

@@ -1,0 +1,1009 @@
+2026-10-06 14:10:41,241 - INFO - ============================================================
+2026-10-06 14:10:41,242 - INFO - EXTENDED-SPACE FWI RUN CONFIGURATION (parallel, 5 workers)
+2026-10-06 14:10:41,242 - INFO - ============================================================
+2026-10-06 14:10:41,243 - INFO - Save directory   : marmousi_es_fwi_results
+2026-10-06 14:10:41,243 - INFO - Iterations       : 100
+2026-10-06 14:10:41,243 - INFO - Grid shape       : (272, 56)  (nbl=20)
+2026-10-06 14:10:41,244 - INFO - Shots / receivers: 24 / 400
+2026-10-06 14:10:41,244 - INFO - Dense-grid points: 29952  (STEP_X=1, STEP_Z=1)
+2026-10-06 14:10:41,245 - INFO - ============================================================
+2026-10-06 14:10:41,246 - INFO - === Extended-space FWI iteration 1/100 ===
+2026-10-06 14:10:45,277 - INFO -   [alpha pass] 10/24 shots don2026-10-08 18:57:24,262 - INFO - observed data: shot 10/24
+2026-10-08 18:57:24,506 - INFO - observed data: shot 20/24
+2026-10-08 18:57:24,569 - INFO - observed data: shot 24/24
+2026-10-08 18:57:24,570 - INFO - d_obs computed for 24 shots in 2.9 s (69.6 MB) using 12 parallel workers
+6 14:11:00,512 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:11:02,713 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:11:02,714 - INFO -   max|dm|=1.2380e-04  max(m)=4.4451e-01
+2026-10-06 14:11:02,878 - INFO - Iteration 1 done in 21.6s  phi=4.9903e+09  alpha=5.0693e-12
+2026-10-06 14:11:02,878 - INFO - === Extended-space FWI iteration 2/100 ===
+2026-10-06 14:11:06,829 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:11:10,606 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:11:11,725 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:11:11,745 - INFO -   objective=4.9910e+09  alpha=5.0540e-12
+2026-10-06 14:11:16,523 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:11:21,184 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:11:23,381 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:11:23,382 - INFO -   max|dm|=1.6385e-04  max(m)=4.4457e-01
+2026-10-06 14:11:23,542 - INFO - Iteration 2 done in 20.7s  phi=4.9910e+09  alpha=5.0540e-12
+2026-10-06 14:11:23,542 - INFO - === Extended-space FWI iteration 3/100 ===
+2026-10-06 14:11:27,491 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:11:31,327 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:11:32,317 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:11:32,342 - INFO -   objective=4.9640e+09  alpha=5.0001e-12
+2026-10-06 14:11:37,093 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:11:41,751 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:11:44,006 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:11:44,006 - INFO -   max|dm|=1.9969e-04  max(m)=4.4473e-01
+2026-10-06 14:11:44,138 - INFO - Iteration 3 done in 20.6s  phi=4.9640e+09  alpha=5.0001e-12
+2026-10-06 14:11:44,139 - INFO - === Extended-space FWI iteration 4/100 ===
+2026-10-06 14:11:48,091 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:11:52,018 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:11:52,921 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:11:52,946 - INFO -   objective=4.9942e+09  alpha=5.0169e-12
+2026-10-06 14:11:57,679 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:12:02,195 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:12:04,334 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:12:04,334 - INFO -   max|dm|=2.3637e-04  max(m)=4.4493e-01
+2026-10-06 14:12:04,464 - INFO - Iteration 4 done in 20.3s  phi=4.9942e+09  alpha=5.0169e-12
+2026-10-06 14:12:04,464 - INFO - === Extended-space FWI iteration 5/100 ===
+2026-10-06 14:12:08,858 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:12:12,279 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:12:14,148 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:12:14,174 - INFO -   objective=4.9949e+09  alpha=4.9569e-12
+2026-10-06 14:12:18,868 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:12:22,769 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:12:24,493 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:12:24,494 - INFO -   max|dm|=2.7194e-04  max(m)=4.4517e-01
+2026-10-06 14:12:24,660 - INFO - Iteration 5 done in 20.2s  phi=4.9949e+09  alpha=4.9569e-12
+2026-10-06 14:12:24,661 - INFO - === Extended-space FWI iteration 6/100 ===
+2026-10-06 14:12:28,654 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:12:32,499 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:12:33,438 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:12:33,458 - INFO -   objective=4.9612e+09  alpha=4.8726e-12
+2026-10-06 14:12:38,159 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:12:42,811 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:12:45,082 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:12:45,082 - INFO -   max|dm|=3.0217e-04  max(m)=4.4544e-01
+2026-10-06 14:12:45,245 - INFO - Iteration 6 done in 20.6s  phi=4.9612e+09  alpha=4.8726e-12
+2026-10-06 14:12:45,246 - INFO - === Extended-space FWI iteration 7/100 ===
+2026-10-06 14:12:50,029 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:12:54,287 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:12:55,818 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:12:55,838 - INFO -   objective=4.9940e+09  alpha=4.8651e-12
+2026-10-06 14:13:00,696 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:13:05,402 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:13:07,686 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:13:07,686 - INFO -   max|dm|=3.3166e-04  max(m)=4.4574e-01
+2026-10-06 14:13:07,848 - INFO - Iteration 7 done in 22.6s  phi=4.9940e+09  alpha=4.8651e-12
+2026-10-06 14:13:07,848 - INFO - === Extended-space FWI iteration 8/100 ===
+2026-10-06 14:13:12,758 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:13:16,603 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:13:18,424 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:13:18,444 - INFO -   objective=4.9962e+09  alpha=4.8204e-12
+2026-10-06 14:13:23,291 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:13:27,999 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:13:30,282 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:13:30,283 - INFO -   max|dm|=3.5872e-04  max(m)=4.4607e-01
+2026-10-06 14:13:30,445 - INFO - Iteration 8 done in 22.6s  phi=4.9962e+09  alpha=4.8204e-12
+2026-10-06 14:13:30,446 - INFO - === Extended-space FWI iteration 9/100 ===
+2026-10-06 14:13:35,272 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:13:39,132 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:13:40,332 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:13:40,352 - INFO -   objective=4.9986e+09  alpha=4.7721e-12
+2026-10-06 14:13:45,858 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:13:50,414 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:13:52,110 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:13:52,111 - INFO -   max|dm|=3.8243e-04  max(m)=4.4642e-01
+2026-10-06 14:13:52,272 - INFO - Iteration 9 done in 21.8s  phi=4.9986e+09  alpha=4.7721e-12
+2026-10-06 14:13:52,272 - INFO - === Extended-space FWI iteration 10/100 ===
+2026-10-06 14:13:57,222 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:14:01,029 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:14:02,147 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:14:02,167 - INFO -   objective=5.0014e+09  alpha=4.7081e-12
+2026-10-06 14:14:06,863 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:14:11,469 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:14:13,632 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:14:13,633 - INFO -   max|dm|=4.0322e-04  max(m)=4.4680e-01
+2026-10-06 14:14:13,796 - INFO - Iteration 10 done in 21.5s  phi=5.0014e+09  alpha=4.7081e-12
+2026-10-06 14:14:13,796 - INFO - === Extended-space FWI iteration 11/100 ===
+2026-10-06 14:14:17,783 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:14:21,575 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:14:22,573 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:14:22,593 - INFO -   objective=5.0087e+09  alpha=4.6687e-12
+2026-10-06 14:14:27,309 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:14:31,861 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:14:34,008 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:14:34,009 - INFO -   max|dm|=4.2296e-04  max(m)=4.4720e-01
+2026-10-06 14:14:34,173 - INFO - Iteration 11 done in 20.4s  phi=5.0087e+09  alpha=4.6687e-12
+2026-10-06 14:14:34,174 - INFO - === Extended-space FWI iteration 12/100 ===
+2026-10-06 14:14:38,590 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:14:41,903 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:14:43,713 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:14:43,734 - INFO -   objective=5.0117e+09  alpha=4.6143e-12
+2026-10-06 14:14:48,433 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:14:52,960 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:14:55,151 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:14:55,151 - INFO -   max|dm|=4.4355e-04  max(m)=4.4761e-01
+2026-10-06 14:14:55,313 - INFO - Iteration 12 done in 21.1s  phi=5.0117e+09  alpha=4.6143e-12
+2026-10-06 14:14:55,314 - INFO - === Extended-space FWI iteration 13/100 ===
+2026-10-06 14:14:59,238 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:15:03,059 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:15:04,091 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:15:04,111 - INFO -   objective=5.0148e+09  alpha=4.5591e-12
+2026-10-06 14:15:08,803 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:15:13,369 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:15:15,576 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:15:15,577 - INFO -   max|dm|=4.5848e-04  max(m)=4.4804e-01
+2026-10-06 14:15:15,739 - INFO - Iteration 13 done in 20.4s  phi=5.0148e+09  alpha=4.5591e-12
+2026-10-06 14:15:15,740 - INFO - === Extended-space FWI iteration 14/100 ===
+2026-10-06 14:15:19,691 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:15:23,481 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:15:24,539 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:15:24,563 - INFO -   objective=5.0183e+09  alpha=4.4905e-12
+2026-10-06 14:15:29,257 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:15:33,835 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:15:36,014 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:15:36,015 - INFO -   max|dm|=4.7055e-04  max(m)=4.4850e-01
+2026-10-06 14:15:36,145 - INFO - Iteration 14 done in 20.4s  phi=5.0183e+09  alpha=4.4905e-12
+2026-10-06 14:15:36,145 - INFO - === Extended-space FWI iteration 15/100 ===
+2026-10-06 14:15:40,086 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:15:43,894 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:15:44,919 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:15:44,944 - INFO -   objective=5.0218e+09  alpha=4.4346e-12
+2026-10-06 14:15:49,651 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:15:54,165 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:15:56,382 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:15:56,383 - INFO -   max|dm|=4.8018e-04  max(m)=4.4897e-01
+2026-10-06 14:15:56,512 - INFO - Iteration 15 done in 20.4s  phi=5.0218e+09  alpha=4.4346e-12
+2026-10-06 14:15:56,513 - INFO - === Extended-space FWI iteration 16/100 ===
+2026-10-06 14:16:00,478 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:16:04,321 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:16:05,305 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:16:05,332 - INFO -   objective=5.0263e+09  alpha=4.3930e-12
+2026-10-06 14:16:10,061 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:16:14,636 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:16:16,782 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:16:16,783 - INFO -   max|dm|=4.8612e-04  max(m)=4.4945e-01
+2026-10-06 14:16:16,914 - INFO - Iteration 16 done in 20.4s  phi=5.0263e+09  alpha=4.3930e-12
+2026-10-06 14:16:16,915 - INFO - === Extended-space FWI iteration 17/100 ===
+2026-10-06 14:16:20,911 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:16:24,789 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:16:25,678 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:16:25,703 - INFO -   objective=5.0293e+09  alpha=4.3113e-12
+2026-10-06 14:16:30,308 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:16:34,288 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:16:34,979 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:16:34,979 - INFO -   max|dm|=4.9164e-04  max(m)=4.4993e-01
+2026-10-06 14:16:35,108 - INFO - Iteration 17 done in 18.2s  phi=5.0293e+09  alpha=4.3113e-12
+2026-10-06 14:16:35,108 - INFO - === Extended-space FWI iteration 18/100 ===
+2026-10-06 14:16:38,978 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:16:41,863 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:16:42,875 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:16:42,895 - INFO -   objective=4.9979e+09  alpha=4.2099e-12
+2026-10-06 14:16:47,511 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:16:51,448 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:16:52,409 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:16:52,410 - INFO -   max|dm|=4.9538e-04  max(m)=4.5042e-01
+2026-10-06 14:16:52,572 - INFO - Iteration 18 done in 17.5s  phi=4.9979e+09  alpha=4.2099e-12
+2026-10-06 14:16:52,573 - INFO - === Extended-space FWI iteration 19/100 ===
+2026-10-06 14:16:56,450 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:16:59,348 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:17:00,394 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:17:00,414 - INFO -   objective=5.0021e+09  alpha=4.1446e-12
+2026-10-06 14:17:04,994 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:17:08,883 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:17:09,612 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:17:09,612 - INFO -   max|dm|=4.9274e-04  max(m)=4.5088e-01
+2026-10-06 14:17:09,775 - INFO - Iteration 19 done in 17.2s  phi=5.0021e+09  alpha=4.1446e-12
+2026-10-06 14:17:09,776 - INFO - === Extended-space FWI iteration 20/100 ===
+2026-10-06 14:17:13,698 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:17:16,612 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:17:18,382 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:17:18,401 - INFO -   objective=5.0062e+09  alpha=4.0935e-12
+2026-10-06 14:17:22,955 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:17:26,910 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:17:28,530 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:17:28,531 - INFO -   max|dm|=4.8156e-04  max(m)=4.5137e-01
+2026-10-06 14:17:28,692 - INFO - Iteration 20 done in 18.9s  phi=5.0062e+09  alpha=4.0935e-12
+2026-10-06 14:17:28,693 - INFO - === Extended-space FWI iteration 21/100 ===
+2026-10-06 14:17:32,549 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:17:35,421 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:17:36,417 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:17:36,437 - INFO -   objective=5.0181e+09  alpha=4.0608e-12
+2026-10-06 14:17:41,021 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:17:44,923 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:17:45,637 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:17:45,638 - INFO -   max|dm|=4.9154e-04  max(m)=4.5186e-01
+2026-10-06 14:17:45,801 - INFO - Iteration 21 done in 17.1s  phi=5.0181e+09  alpha=4.0608e-12
+2026-10-06 14:17:45,801 - INFO - === Extended-space FWI iteration 22/100 ===
+2026-10-06 14:17:49,662 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:17:52,525 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:17:54,381 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:17:54,400 - INFO -   objective=5.0149e+09  alpha=3.9846e-12
+2026-10-06 14:17:58,934 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:18:02,932 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:18:04,490 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:18:04,491 - INFO -   max|dm|=4.8015e-04  max(m)=4.5231e-01
+2026-10-06 14:18:04,651 - INFO - Iteration 22 done in 18.8s  phi=5.0149e+09  alpha=3.9846e-12
+2026-10-06 14:18:04,651 - INFO - === Extended-space FWI iteration 23/100 ===
+2026-10-06 14:18:08,569 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:18:11,245 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:18:12,477 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:18:12,496 - INFO -   objective=5.0271e+09  alpha=3.9548e-12
+2026-10-06 14:18:17,066 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:18:20,990 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:18:21,697 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:18:21,698 - INFO -   max|dm|=4.7614e-04  max(m)=4.5278e-01
+2026-10-06 14:18:21,858 - INFO - Iteration 23 done in 17.2s  phi=5.0271e+09  alpha=3.9548e-12
+2026-10-06 14:18:21,859 - INFO - === Extended-space FWI iteration 24/100 ===
+2026-10-06 14:18:25,733 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:18:28,648 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:18:29,567 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:18:29,586 - INFO -   objective=5.0240e+09  alpha=3.8824e-12
+2026-10-06 14:18:34,145 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:18:38,145 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:18:38,739 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:18:38,740 - INFO -   max|dm|=4.7911e-04  max(m)=4.5324e-01
+2026-10-06 14:18:38,904 - INFO - Iteration 24 done in 17.0s  phi=5.0240e+09  alpha=3.8824e-12
+2026-10-06 14:18:38,904 - INFO - === Extended-space FWI iteration 25/100 ===
+2026-10-06 14:18:43,266 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:18:45,762 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:18:47,648 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:18:47,669 - INFO -   objective=5.0285e+09  alpha=3.8412e-12
+2026-10-06 14:18:52,257 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:18:56,118 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:18:56,905 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:18:56,906 - INFO -   max|dm|=4.7403e-04  max(m)=4.5369e-01
+2026-10-06 14:18:57,040 - INFO - Iteration 25 done in 18.1s  phi=5.0285e+09  alpha=3.8412e-12
+2026-10-06 14:18:57,040 - INFO - === Extended-space FWI iteration 26/100 ===
+2026-10-06 14:19:00,962 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:19:03,789 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:19:04,866 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:19:04,891 - INFO -   objective=5.0333e+09  alpha=3.7897e-12
+2026-10-06 14:19:09,511 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:19:13,300 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:19:14,163 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:19:14,164 - INFO -   max|dm|=4.6137e-04  max(m)=4.5413e-01
+2026-10-06 14:19:14,291 - INFO - Iteration 26 done in 17.3s  phi=5.0333e+09  alpha=3.7897e-12
+2026-10-06 14:19:14,292 - INFO - === Extended-space FWI iteration 27/100 ===
+2026-10-06 14:19:18,149 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:19:21,065 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:19:22,031 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:19:22,056 - INFO -   objective=5.0261e+09  alpha=3.7502e-12
+2026-10-06 14:19:26,603 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:19:30,558 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:19:31,236 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:19:31,236 - INFO -   max|dm|=4.6315e-04  max(m)=4.5458e-01
+2026-10-06 14:19:31,365 - INFO - Iteration 27 done in 17.1s  phi=5.0261e+09  alpha=3.7502e-12
+2026-10-06 14:19:31,366 - INFO - === Extended-space FWI iteration 28/100 ===
+2026-10-06 14:19:35,267 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:19:38,048 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:19:40,123 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:19:40,148 - INFO -   objective=5.0428e+09  alpha=3.7052e-12
+2026-10-06 14:19:44,796 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:19:48,608 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:19:49,471 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:19:49,472 - INFO -   max|dm|=4.5704e-04  max(m)=4.5501e-01
+2026-10-06 14:19:49,603 - INFO - Iteration 28 done in 18.2s  phi=5.0428e+09  alpha=3.7052e-12
+2026-10-06 14:19:49,603 - INFO - === Extended-space FWI iteration 29/100 ===
+2026-10-06 14:19:53,491 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:19:56,347 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:19:57,333 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:19:57,358 - INFO -   objective=5.0476e+09  alpha=3.6721e-12
+2026-10-06 14:20:01,742 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:20:04,614 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:20:06,559 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:20:06,560 - INFO -   max|dm|=4.6094e-04  max(m)=4.5546e-01
+2026-10-06 14:20:06,693 - INFO - Iteration 29 done in 17.1s  phi=5.0476e+09  alpha=3.6721e-12
+2026-10-06 14:20:06,694 - INFO - === Extended-space FWI iteration 30/100 ===
+2026-10-06 14:20:10,081 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:20:12,575 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:20:14,470 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:20:14,490 - INFO -   objective=5.0716e+09  alpha=3.6569e-12
+2026-10-06 14:20:18,871 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:20:21,720 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:20:23,619 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:20:23,620 - INFO -   max|dm|=4.6402e-04  max(m)=4.5591e-01
+2026-10-06 14:20:23,878 - INFO - Iteration 30 done in 17.2s  phi=5.0716e+09  alpha=3.6569e-12
+2026-10-06 14:20:23,879 - INFO - === Extended-space FWI iteration 31/100 ===
+2026-10-06 14:20:27,232 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:20:29,697 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:20:31,536 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:20:31,556 - INFO -   objective=5.0892e+09  alpha=3.6217e-12
+2026-10-06 14:20:35,973 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:20:38,854 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:20:40,679 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:20:40,680 - INFO -   max|dm|=4.6874e-04  max(m)=4.5636e-01
+2026-10-06 14:20:40,844 - INFO - Iteration 31 done in 17.0s  phi=5.0892e+09  alpha=3.6217e-12
+2026-10-06 14:20:40,844 - INFO - === Extended-space FWI iteration 32/100 ===
+2026-10-06 14:20:44,326 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:20:46,671 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:20:47,633 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:20:47,653 - INFO -   objective=5.0941e+09  alpha=3.5947e-12
+2026-10-06 14:20:52,052 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:20:54,943 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:20:56,734 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:20:56,735 - INFO -   max|dm|=4.7603e-04  max(m)=4.5681e-01
+2026-10-06 14:20:56,897 - INFO - Iteration 32 done in 16.1s  phi=5.0941e+09  alpha=3.5947e-12
+2026-10-06 14:20:56,898 - INFO - === Extended-space FWI iteration 33/100 ===
+2026-10-06 14:21:00,259 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:21:02,538 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:21:03,617 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:21:03,638 - INFO -   objective=5.0867e+09  alpha=3.5506e-12
+2026-10-06 14:21:07,942 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:21:10,759 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:21:12,690 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:21:12,691 - INFO -   max|dm|=4.8035e-04  max(m)=4.5725e-01
+2026-10-06 14:21:12,853 - INFO - Iteration 33 done in 16.0s  phi=5.0867e+09  alpha=3.5506e-12
+2026-10-06 14:21:12,854 - INFO - === Extended-space FWI iteration 34/100 ===
+2026-10-06 14:21:16,212 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:21:18,464 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:21:19,547 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:21:19,567 - INFO -   objective=5.1043e+09  alpha=3.5325e-12
+2026-10-06 14:21:23,944 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:21:26,809 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:21:28,647 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:21:28,647 - INFO -   max|dm|=4.8464e-04  max(m)=4.5768e-01
+2026-10-06 14:21:28,809 - INFO - Iteration 34 done in 16.0s  phi=5.1043e+09  alpha=3.5325e-12
+2026-10-06 14:21:28,810 - INFO - === Extended-space FWI iteration 35/100 ===
+2026-10-06 14:21:32,238 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:21:34,503 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:21:35,562 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:21:35,583 - INFO -   objective=5.1096e+09  alpha=3.4977e-12
+2026-10-06 14:21:39,952 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:21:42,815 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:21:44,723 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:21:44,724 - INFO -   max|dm|=4.8882e-04  max(m)=4.5811e-01
+2026-10-06 14:21:44,891 - INFO - Iteration 35 done in 16.1s  phi=5.1096e+09  alpha=3.4977e-12
+2026-10-06 14:21:44,891 - INFO - === Extended-space FWI iteration 36/100 ===
+2026-10-06 14:21:48,748 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:21:51,568 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:21:52,640 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:21:52,661 - INFO -   objective=5.1022e+09  alpha=3.4705e-12
+2026-10-06 14:21:57,025 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:21:59,901 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:22:01,737 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:22:01,738 - INFO -   max|dm|=4.9236e-04  max(m)=4.5854e-01
+2026-10-06 14:22:01,901 - INFO - Iteration 36 done in 17.0s  phi=5.1022e+09  alpha=3.4705e-12
+2026-10-06 14:22:01,901 - INFO - === Extended-space FWI iteration 37/100 ===
+2026-10-06 14:22:05,338 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:22:07,764 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:22:09,645 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:22:09,664 - INFO -   objective=5.1200e+09  alpha=3.4448e-12
+2026-10-06 14:22:14,370 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:22:19,053 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:22:21,178 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:22:21,179 - INFO -   max|dm|=4.9684e-04  max(m)=4.5894e-01
+2026-10-06 14:22:21,341 - INFO - Iteration 37 done in 19.4s  phi=5.1200e+09  alpha=3.4448e-12
+2026-10-06 14:22:21,341 - INFO - === Extended-space FWI iteration 38/100 ===
+2026-10-06 14:22:25,765 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:22:29,157 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:22:30,949 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:22:30,969 - INFO -   objective=5.1128e+09  alpha=3.4085e-12
+2026-10-06 14:22:35,663 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:22:40,292 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:22:42,379 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:22:42,380 - INFO -   max|dm|=5.0018e-04  max(m)=4.5936e-01
+2026-10-06 14:22:42,546 - INFO - Iteration 38 done in 21.2s  phi=5.1128e+09  alpha=3.4085e-12
+2026-10-06 14:22:42,546 - INFO - === Extended-space FWI iteration 39/100 ===
+2026-10-06 14:22:46,577 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:22:50,388 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:22:51,381 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:22:51,401 - INFO -   objective=5.1335e+09  alpha=3.4115e-12
+2026-10-06 14:22:56,157 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:23:00,747 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:23:02,676 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:23:02,677 - INFO -   max|dm|=5.0453e-04  max(m)=4.5976e-01
+2026-10-06 14:23:02,839 - INFO - Iteration 39 done in 20.3s  phi=5.1335e+09  alpha=3.4115e-12
+2026-10-06 14:23:02,839 - INFO - === Extended-space FWI iteration 40/100 ===
+2026-10-06 14:23:06,863 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:23:10,547 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:23:12,406 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:23:12,430 - INFO -   objective=5.1359e+09  alpha=3.3694e-12
+2026-10-06 14:23:17,197 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:23:21,903 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:23:23,880 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:23:23,881 - INFO -   max|dm|=5.0938e-04  max(m)=4.6016e-01
+2026-10-06 14:23:24,046 - INFO - Iteration 40 done in 21.2s  phi=5.1359e+09  alpha=3.3694e-12
+2026-10-06 14:23:24,046 - INFO - === Extended-space FWI iteration 41/100 ===
+2026-10-06 14:23:27,999 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:23:31,760 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:23:32,811 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:23:32,831 - INFO -   objective=5.1442e+09  alpha=3.3561e-12
+2026-10-06 14:23:37,220 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:23:40,065 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:23:42,054 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:23:42,055 - INFO -   max|dm|=5.1189e-04  max(m)=4.6057e-01
+2026-10-06 14:23:42,218 - INFO - Iteration 41 done in 18.2s  phi=5.1442e+09  alpha=3.3561e-12
+2026-10-06 14:23:42,219 - INFO - === Extended-space FWI iteration 42/100 ===
+2026-10-06 14:23:45,597 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:23:48,072 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:23:49,942 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:23:49,962 - INFO -   objective=5.1467e+09  alpha=3.3281e-12
+2026-10-06 14:23:54,321 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:23:57,174 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:23:59,168 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:23:59,169 - INFO -   max|dm|=5.1249e-04  max(m)=4.6096e-01
+2026-10-06 14:23:59,332 - INFO - Iteration 42 done in 17.1s  phi=5.1467e+09  alpha=3.3281e-12
+2026-10-06 14:23:59,332 - INFO - === Extended-space FWI iteration 43/100 ===
+2026-10-06 14:24:02,736 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:24:05,167 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:24:06,159 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:24:06,178 - INFO -   objective=5.1522e+09  alpha=3.3030e-12
+2026-10-06 14:24:10,553 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:24:13,418 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:24:15,441 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:24:15,442 - INFO -   max|dm|=5.1601e-04  max(m)=4.6138e-01
+2026-10-06 14:24:15,607 - INFO - Iteration 43 done in 16.3s  phi=5.1522e+09  alpha=3.3030e-12
+2026-10-06 14:24:15,607 - INFO - === Extended-space FWI iteration 44/100 ===
+2026-10-06 14:24:19,033 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:24:21,399 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:24:22,431 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:24:22,451 - INFO -   objective=5.1453e+09  alpha=3.2728e-12
+2026-10-06 14:24:26,812 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:24:29,659 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:24:31,661 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:24:31,662 - INFO -   max|dm|=5.1935e-04  max(m)=4.6179e-01
+2026-10-06 14:24:31,826 - INFO - Iteration 44 done in 16.2s  phi=5.1453e+09  alpha=3.2728e-12
+2026-10-06 14:24:31,827 - INFO - === Extended-space FWI iteration 45/100 ===
+2026-10-06 14:24:35,672 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:24:38,390 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:24:39,663 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:24:39,689 - INFO -   objective=5.1631e+09  alpha=3.2670e-12
+2026-10-06 14:24:44,305 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:24:48,003 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:24:49,063 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:24:49,063 - INFO -   max|dm|=5.2576e-04  max(m)=4.6220e-01
+2026-10-06 14:24:49,190 - INFO - Iteration 45 done in 17.4s  phi=5.1631e+09  alpha=3.2670e-12
+2026-10-06 14:24:49,190 - INFO - === Extended-space FWI iteration 46/100 ===
+2026-10-06 14:24:53,177 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:24:55,825 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:24:57,164 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:24:57,188 - INFO -   objective=5.1563e+09  alpha=3.2375e-12
+2026-10-06 14:25:01,734 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:25:05,717 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:25:06,636 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:25:06,637 - INFO -   max|dm|=5.2817e-04  max(m)=4.6260e-01
+2026-10-06 14:25:06,770 - INFO - Iteration 46 done in 17.6s  phi=5.1563e+09  alpha=3.2375e-12
+2026-10-06 14:25:06,771 - INFO - === Extended-space FWI iteration 47/100 ===
+2026-10-06 14:25:10,765 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:25:13,397 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:25:14,701 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:25:14,725 - INFO -   objective=5.1505e+09  alpha=3.2155e-12
+2026-10-06 14:25:19,421 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:25:23,159 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:25:24,264 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:25:24,265 - INFO -   max|dm|=5.3119e-04  max(m)=4.6299e-01
+2026-10-06 14:25:24,397 - INFO - Iteration 47 done in 17.6s  phi=5.1505e+09  alpha=3.2155e-12
+2026-10-06 14:25:24,398 - INFO - === Extended-space FWI iteration 48/100 ===
+2026-10-06 14:25:28,325 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:25:31,143 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:25:32,375 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:25:32,395 - INFO -   objective=5.1552e+09  alpha=3.2651e-12
+2026-10-06 14:25:36,975 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:25:40,956 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:25:41,874 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:25:41,875 - INFO -   max|dm|=5.3445e-04  max(m)=4.6338e-01
+2026-10-06 14:25:42,044 - INFO - Iteration 48 done in 17.6s  phi=5.1552e+09  alpha=3.2651e-12
+2026-10-06 14:25:42,045 - INFO - === Extended-space FWI iteration 49/100 ===
+2026-10-06 14:25:45,923 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:25:48,764 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:25:49,949 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:25:49,968 - INFO -   objective=5.1517e+09  alpha=3.2874e-12
+2026-10-06 14:25:54,587 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:25:58,315 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:25:59,354 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:25:59,355 - INFO -   max|dm|=5.3780e-04  max(m)=4.6377e-01
+2026-10-06 14:25:59,518 - INFO - Iteration 49 done in 17.5s  phi=5.1517e+09  alpha=3.2874e-12
+2026-10-06 14:25:59,519 - INFO - === Extended-space FWI iteration 50/100 ===
+2026-10-06 14:26:03,390 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:26:06,168 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:26:07,496 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:26:07,515 - INFO -   objective=5.1763e+09  alpha=3.3680e-12
+2026-10-06 14:26:12,228 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:26:15,823 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:26:16,888 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:26:16,889 - INFO -   max|dm|=5.4167e-04  max(m)=4.6416e-01
+2026-10-06 14:26:17,053 - INFO - Iteration 50 done in 17.5s  phi=5.1763e+09  alpha=3.3680e-12
+2026-10-06 14:26:17,054 - INFO - === Extended-space FWI iteration 51/100 ===
+2026-10-06 14:26:20,997 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:26:23,640 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:26:24,985 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:26:25,006 - INFO -   objective=5.1814e+09  alpha=3.4217e-12
+2026-10-06 14:26:29,655 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:26:33,427 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:26:34,431 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:26:34,432 - INFO -   max|dm|=5.4599e-04  max(m)=4.6456e-01
+2026-10-06 14:26:34,599 - INFO - Iteration 51 done in 17.5s  phi=5.1814e+09  alpha=3.4217e-12
+2026-10-06 14:26:34,600 - INFO - === Extended-space FWI iteration 52/100 ===
+2026-10-06 14:26:38,529 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:26:41,296 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:26:42,478 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:26:42,498 - INFO -   objective=5.1752e+09  alpha=3.4765e-12
+2026-10-06 14:26:47,100 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:26:51,080 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:26:52,729 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:26:52,730 - INFO -   max|dm|=5.5107e-04  max(m)=4.6510e-01
+2026-10-06 14:26:52,893 - INFO - Iteration 52 done in 18.3s  phi=5.1752e+09  alpha=3.4765e-12
+2026-10-06 14:26:52,893 - INFO - === Extended-space FWI iteration 53/100 ===
+2026-10-06 14:26:56,787 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:26:59,703 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:27:00,623 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:27:00,643 - INFO -   objective=5.1806e+09  alpha=3.5325e-12
+2026-10-06 14:27:05,310 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:27:09,062 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:27:10,023 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:27:10,024 - INFO -   max|dm|=5.5598e-04  max(m)=4.6566e-01
+2026-10-06 14:27:10,190 - INFO - Iteration 53 done in 17.3s  phi=5.1806e+09  alpha=3.5325e-12
+2026-10-06 14:27:10,191 - INFO - === Extended-space FWI iteration 54/100 ===
+2026-10-06 14:27:14,038 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:27:17,002 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:27:17,957 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:27:17,977 - INFO -   objective=5.1862e+09  alpha=3.5896e-12
+2026-10-06 14:27:22,562 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:27:26,401 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:27:28,148 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:27:28,149 - INFO -   max|dm|=5.6125e-04  max(m)=4.6621e-01
+2026-10-06 14:27:28,319 - INFO - Iteration 54 done in 18.1s  phi=5.1862e+09  alpha=3.5896e-12
+2026-10-06 14:27:28,320 - INFO - === Extended-space FWI iteration 55/100 ===
+2026-10-06 14:27:32,221 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:27:35,071 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:27:36,257 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:27:36,277 - INFO -   objective=5.1833e+09  alpha=3.6307e-12
+2026-10-06 14:27:41,065 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:27:45,701 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:27:47,656 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:27:47,657 - INFO -   max|dm|=5.6646e-04  max(m)=4.6677e-01
+2026-10-06 14:27:47,822 - INFO - Iteration 55 done in 19.5s  phi=5.1833e+09  alpha=3.6307e-12
+2026-10-06 14:27:47,823 - INFO - === Extended-space FWI iteration 56/100 ===
+2026-10-06 14:27:51,833 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:27:55,553 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:27:56,603 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:27:56,623 - INFO -   objective=5.2212e+09  alpha=3.7429e-12
+2026-10-06 14:28:01,200 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:28:05,197 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:28:05,990 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:28:05,990 - INFO -   max|dm|=5.7218e-04  max(m)=4.6734e-01
+2026-10-06 14:28:06,123 - INFO - Iteration 56 done in 18.3s  phi=5.2212e+09  alpha=3.7429e-12
+2026-10-06 14:28:06,123 - INFO - === Extended-space FWI iteration 57/100 ===
+2026-10-06 14:28:10,143 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:28:13,964 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:28:14,883 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:28:14,909 - INFO -   objective=5.1827e+09  alpha=3.7630e-12
+2026-10-06 14:28:19,663 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:28:24,286 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:28:26,451 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:28:26,451 - INFO -   max|dm|=5.7798e-04  max(m)=4.6791e-01
+2026-10-06 14:28:26,583 - INFO - Iteration 57 done in 20.5s  phi=5.1827e+09  alpha=3.7630e-12
+2026-10-06 14:28:26,583 - INFO - === Extended-space FWI iteration 58/100 ===
+2026-10-06 14:28:30,589 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:28:34,356 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:28:35,288 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:28:35,314 - INFO -   objective=5.2348e+09  alpha=3.8971e-12
+2026-10-06 14:28:40,035 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:28:44,609 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:28:46,821 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:28:46,822 - INFO -   max|dm|=5.8424e-04  max(m)=4.6849e-01
+2026-10-06 14:28:46,950 - INFO - Iteration 58 done in 20.4s  phi=5.2348e+09  alpha=3.8971e-12
+2026-10-06 14:28:46,951 - INFO - === Extended-space FWI iteration 59/100 ===
+2026-10-06 14:28:51,211 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:28:54,746 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:28:56,615 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:28:56,641 - INFO -   objective=5.2409e+09  alpha=3.9901e-12
+2026-10-06 14:29:01,363 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:29:05,988 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:29:08,195 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:29:08,196 - INFO -   max|dm|=5.9095e-04  max(m)=4.6907e-01
+2026-10-06 14:29:08,446 - INFO - Iteration 59 done in 21.5s  phi=5.2409e+09  alpha=3.9901e-12
+2026-10-06 14:29:08,447 - INFO - === Extended-space FWI iteration 60/100 ===
+2026-10-06 14:29:12,773 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:29:16,295 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:29:18,116 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:29:18,142 - INFO -   objective=5.2466e+09  alpha=4.0275e-12
+2026-10-06 14:29:22,767 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:29:27,383 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:29:29,592 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:29:29,592 - INFO -   max|dm|=5.9775e-04  max(m)=4.6966e-01
+2026-10-06 14:29:29,724 - INFO - Iteration 60 done in 21.3s  phi=5.2466e+09  alpha=4.0275e-12
+2026-10-06 14:29:29,725 - INFO - === Extended-space FWI iteration 61/100 ===
+2026-10-06 14:29:33,669 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:29:37,434 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:29:38,471 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:29:38,496 - INFO -   objective=5.2546e+09  alpha=4.1257e-12
+2026-10-06 14:29:43,210 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:29:47,763 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:29:49,947 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:29:49,948 - INFO -   max|dm|=6.0473e-04  max(m)=4.7026e-01
+2026-10-06 14:29:50,078 - INFO - Iteration 61 done in 20.4s  phi=5.2546e+09  alpha=4.1257e-12
+2026-10-06 14:29:50,079 - INFO - === Extended-space FWI iteration 62/100 ===
+2026-10-06 14:29:54,032 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:29:57,811 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:29:58,824 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:29:58,848 - INFO -   objective=5.2608e+09  alpha=4.1946e-12
+2026-10-06 14:30:03,542 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:30:08,045 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:30:10,185 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:30:10,186 - INFO -   max|dm|=6.1184e-04  max(m)=4.7087e-01
+2026-10-06 14:30:10,319 - INFO - Iteration 62 done in 20.2s  phi=5.2608e+09  alpha=4.1946e-12
+2026-10-06 14:30:10,320 - INFO - === Extended-space FWI iteration 63/100 ===
+2026-10-06 14:30:14,654 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:30:18,083 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:30:19,896 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:30:19,922 - INFO -   objective=5.2683e+09  alpha=4.2813e-12
+2026-10-06 14:30:24,762 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:30:29,527 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:30:31,823 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:30:31,824 - INFO -   max|dm|=6.1915e-04  max(m)=4.7148e-01
+2026-10-06 14:30:31,956 - INFO - Iteration 63 done in 21.6s  phi=5.2683e+09  alpha=4.2813e-12
+2026-10-06 14:30:31,957 - INFO - === Extended-space FWI iteration 64/100 ===
+2026-10-06 14:30:37,053 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:30:40,905 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:30:41,964 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:30:41,989 - INFO -   objective=5.2764e+09  alpha=4.3999e-12
+2026-10-06 14:30:46,874 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:30:52,477 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:30:53,911 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:30:53,912 - INFO -   max|dm|=6.2675e-04  max(m)=4.7210e-01
+2026-10-06 14:30:54,048 - INFO - Iteration 64 done in 22.1s  phi=5.2764e+09  alpha=4.3999e-12
+2026-10-06 14:30:54,048 - INFO - === Extended-space FWI iteration 65/100 ===
+2026-10-06 14:30:58,874 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:31:02,746 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:31:04,020 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:31:04,045 - INFO -   objective=5.2842e+09  alpha=4.4767e-12
+2026-10-06 14:31:08,854 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:31:13,608 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:31:15,877 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:31:15,878 - INFO -   max|dm|=6.3457e-04  max(m)=4.7273e-01
+2026-10-06 14:31:16,010 - INFO - Iteration 65 done in 22.0s  phi=5.2842e+09  alpha=4.4767e-12
+2026-10-06 14:31:16,010 - INFO - === Extended-space FWI iteration 66/100 ===
+2026-10-06 14:31:20,852 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:31:24,683 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:31:25,996 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:31:26,021 - INFO -   objective=5.2925e+09  alpha=4.5703e-12
+2026-10-06 14:31:31,762 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:31:36,353 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:31:37,764 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:31:37,765 - INFO -   max|dm|=6.4507e-04  max(m)=4.7336e-01
+2026-10-06 14:31:37,897 - INFO - Iteration 66 done in 21.9s  phi=5.2925e+09  alpha=4.5703e-12
+2026-10-06 14:31:37,897 - INFO - === Extended-space FWI iteration 67/100 ===
+2026-10-06 14:31:42,003 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:31:45,965 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:31:47,854 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:31:47,878 - INFO -   objective=5.3013e+09  alpha=4.6827e-12
+2026-10-06 14:31:52,705 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:31:57,462 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:31:59,720 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:31:59,721 - INFO -   max|dm|=6.6155e-04  max(m)=4.7400e-01
+2026-10-06 14:31:59,855 - INFO - Iteration 67 done in 22.0s  phi=5.3013e+09  alpha=4.6827e-12
+2026-10-06 14:31:59,855 - INFO - === Extended-space FWI iteration 68/100 ===
+2026-10-06 14:32:04,760 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:32:08,671 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:32:10,580 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:32:10,605 - INFO -   objective=5.3104e+09  alpha=4.7980e-12
+2026-10-06 14:32:15,427 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:32:20,115 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:32:22,365 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:32:22,366 - INFO -   max|dm|=6.7876e-04  max(m)=4.7465e-01
+2026-10-06 14:32:22,497 - INFO - Iteration 68 done in 22.6s  phi=5.3104e+09  alpha=4.7980e-12
+2026-10-06 14:32:22,498 - INFO - === Extended-space FWI iteration 69/100 ===
+2026-10-06 14:32:27,402 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:32:31,230 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:32:32,407 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:32:32,432 - INFO -   objective=5.3199e+09  alpha=4.9171e-12
+2026-10-06 14:32:37,308 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:32:42,000 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:32:44,262 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:32:44,263 - INFO -   max|dm|=6.9807e-04  max(m)=4.7531e-01
+2026-10-06 14:32:44,394 - INFO - Iteration 69 done in 21.9s  phi=5.3199e+09  alpha=4.9171e-12
+2026-10-06 14:32:44,395 - INFO - === Extended-space FWI iteration 70/100 ===
+2026-10-06 14:32:49,334 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:32:53,225 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:32:55,036 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:32:55,061 - INFO -   objective=5.3296e+09  alpha=5.0398e-12
+2026-10-06 14:32:59,935 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:33:04,683 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:33:06,983 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:33:06,983 - INFO -   max|dm|=7.2897e-04  max(m)=4.7598e-01
+2026-10-06 14:33:07,119 - INFO - Iteration 70 done in 22.7s  phi=5.3296e+09  alpha=5.0398e-12
+2026-10-06 14:33:07,120 - INFO - === Extended-space FWI iteration 71/100 ===
+2026-10-06 14:33:12,055 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:33:15,921 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:33:16,996 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:33:17,020 - INFO -   objective=5.3402e+09  alpha=5.1835e-12
+2026-10-06 14:33:21,783 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:33:26,475 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:33:28,678 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:33:28,679 - INFO -   max|dm|=7.3951e-04  max(m)=4.7666e-01
+2026-10-06 14:33:28,808 - INFO - Iteration 71 done in 21.7s  phi=5.3402e+09  alpha=5.1835e-12
+2026-10-06 14:33:28,809 - INFO - === Extended-space FWI iteration 72/100 ===
+2026-10-06 14:33:33,132 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:33:36,632 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:33:37,661 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:33:37,686 - INFO -   objective=5.3506e+09  alpha=5.3139e-12
+2026-10-06 14:33:42,479 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:33:47,194 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:33:49,389 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:33:49,390 - INFO -   max|dm|=7.7258e-04  max(m)=4.7734e-01
+2026-10-06 14:33:49,520 - INFO - Iteration 72 done in 20.7s  phi=5.3506e+09  alpha=5.3139e-12
+2026-10-06 14:33:49,521 - INFO - === Extended-space FWI iteration 73/100 ===
+2026-10-06 14:33:53,917 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:33:57,405 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:33:59,281 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:33:59,306 - INFO -   objective=5.3619e+09  alpha=5.4670e-12
+2026-10-06 14:34:04,082 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:34:08,764 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:34:10,969 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:34:10,970 - INFO -   max|dm|=7.9608e-04  max(m)=4.7804e-01
+2026-10-06 14:34:11,100 - INFO - Iteration 73 done in 21.6s  phi=5.3619e+09  alpha=5.4670e-12
+2026-10-06 14:34:11,100 - INFO - === Extended-space FWI iteration 74/100 ===
+2026-10-06 14:34:15,487 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:34:18,858 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:34:19,908 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:34:19,933 - INFO -   objective=5.3613e+09  alpha=5.5911e-12
+2026-10-06 14:34:24,595 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:34:28,506 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:34:29,431 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:34:29,431 - INFO -   max|dm|=8.2067e-04  max(m)=4.7875e-01
+2026-10-06 14:34:29,563 - INFO - Iteration 74 done in 18.5s  phi=5.3613e+09  alpha=5.5911e-12
+2026-10-06 14:34:29,564 - INFO - === Extended-space FWI iteration 75/100 ===
+2026-10-06 14:34:33,452 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:34:36,215 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:34:37,516 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:34:37,541 - INFO -   objective=5.3410e+09  alpha=5.7168e-12
+2026-10-06 14:34:41,876 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:34:44,690 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:34:46,689 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:34:46,690 - INFO -   max|dm|=8.3216e-04  max(m)=4.7947e-01
+2026-10-06 14:34:46,825 - INFO - Iteration 75 done in 17.3s  phi=5.3410e+09  alpha=5.7168e-12
+2026-10-06 14:34:46,825 - INFO - === Extended-space FWI iteration 76/100 ===
+2026-10-06 14:34:50,203 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:34:53,557 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:34:54,621 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:34:54,647 - INFO -   objective=5.3971e+09  alpha=5.9356e-12
+2026-10-06 14:34:59,378 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:35:03,267 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:35:04,182 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:35:04,183 - INFO -   max|dm|=8.6367e-04  max(m)=4.8020e-01
+2026-10-06 14:35:04,348 - INFO - Iteration 76 done in 17.5s  phi=5.3971e+09  alpha=5.9356e-12
+2026-10-06 14:35:04,348 - INFO - === Extended-space FWI iteration 77/100 ===
+2026-10-06 14:35:08,253 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:35:11,158 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:35:12,259 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:35:12,280 - INFO -   objective=5.3778e+09  alpha=6.0285e-12
+2026-10-06 14:35:17,019 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:35:20,873 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:35:21,828 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:35:21,829 - INFO -   max|dm|=8.9025e-04  max(m)=4.8094e-01
+2026-10-06 14:35:21,974 - INFO - Iteration 77 done in 17.6s  phi=5.3778e+09  alpha=6.0285e-12
+2026-10-06 14:35:21,974 - INFO - === Extended-space FWI iteration 78/100 ===
+2026-10-06 14:35:25,900 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:35:28,762 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:35:29,904 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:35:29,931 - INFO -   objective=5.3907e+09  alpha=6.2054e-12
+2026-10-06 14:35:34,622 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:35:38,591 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:35:39,441 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:35:39,442 - INFO -   max|dm|=9.1099e-04  max(m)=4.8169e-01
+2026-10-06 14:35:39,581 - INFO - Iteration 78 done in 17.6s  phi=5.3907e+09  alpha=6.2054e-12
+2026-10-06 14:35:39,581 - INFO - === Extended-space FWI iteration 79/100 ===
+2026-10-06 14:35:43,486 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:35:46,352 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:35:47,463 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:35:47,489 - INFO -   objective=5.4042e+09  alpha=6.4102e-12
+2026-10-06 14:35:51,889 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:35:54,805 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:35:56,561 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:35:56,562 - INFO -   max|dm|=9.4106e-04  max(m)=4.8246e-01
+2026-10-06 14:35:56,694 - INFO - Iteration 79 done in 17.1s  phi=5.4042e+09  alpha=6.4102e-12
+2026-10-06 14:35:56,694 - INFO - === Extended-space FWI iteration 80/100 ===
+2026-10-06 14:36:00,081 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:36:02,376 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:36:03,430 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:36:03,456 - INFO -   objective=5.4386e+09  alpha=6.7392e-12
+2026-10-06 14:36:07,771 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:36:10,646 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:36:12,823 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:36:12,823 - INFO -   max|dm|=9.7933e-04  max(m)=4.8324e-01
+2026-10-06 14:36:12,957 - INFO - Iteration 80 done in 16.3s  phi=5.4386e+09  alpha=6.7392e-12
+2026-10-06 14:36:12,958 - INFO - === Extended-space FWI iteration 81/100 ===
+2026-10-06 14:36:16,352 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:36:19,443 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:36:20,705 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:36:20,732 - INFO -   objective=5.4659e+09  alpha=7.0808e-12
+2026-10-06 14:36:25,324 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:36:29,263 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:36:30,923 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:36:30,924 - INFO -   max|dm|=1.0151e-03  max(m)=4.8404e-01
+2026-10-06 14:36:31,055 - INFO - Iteration 81 done in 18.1s  phi=5.4659e+09  alpha=7.0808e-12
+2026-10-06 14:36:31,056 - INFO - === Extended-space FWI iteration 82/100 ===
+2026-10-06 14:36:34,938 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:36:37,848 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:36:38,816 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:36:38,842 - INFO -   objective=5.4592e+09  alpha=7.3762e-12
+2026-10-06 14:36:43,411 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:36:47,374 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:36:48,170 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:36:48,171 - INFO -   max|dm|=1.0644e-03  max(m)=4.8485e-01
+2026-10-06 14:36:48,300 - INFO - Iteration 82 done in 17.2s  phi=5.4592e+09  alpha=7.3762e-12
+2026-10-06 14:36:48,301 - INFO - === Extended-space FWI iteration 83/100 ===
+2026-10-06 14:36:52,277 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:36:54,905 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:36:56,246 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:36:56,272 - INFO -   objective=5.4669e+09  alpha=7.7310e-12
+2026-10-06 14:37:00,912 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:37:04,746 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:37:05,677 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:37:05,678 - INFO -   max|dm|=1.0929e-03  max(m)=4.8568e-01
+2026-10-06 14:37:05,815 - INFO - Iteration 83 done in 17.5s  phi=5.4669e+09  alpha=7.7310e-12
+2026-10-06 14:37:05,815 - INFO - === Extended-space FWI iteration 84/100 ===
+2026-10-06 14:37:10,172 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:37:13,520 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:37:14,566 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:37:14,592 - INFO -   objective=5.4697e+09  alpha=8.1178e-12
+2026-10-06 14:37:19,291 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:37:23,852 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:37:26,012 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:37:26,013 - INFO -   max|dm|=1.1357e-03  max(m)=4.8654e-01
+2026-10-06 14:37:26,181 - INFO - Iteration 84 done in 20.4s  phi=5.4697e+09  alpha=8.1178e-12
+2026-10-06 14:37:26,182 - INFO - === Extended-space FWI iteration 85/100 ===
+2026-10-06 14:37:30,518 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:37:33,837 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:37:34,960 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:37:34,980 - INFO -   objective=5.5273e+09  alpha=8.5997e-12
+2026-10-06 14:37:39,598 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:37:44,162 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:37:46,362 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:37:46,363 - INFO -   max|dm|=1.1817e-03  max(m)=4.8741e-01
+2026-10-06 14:37:46,534 - INFO - Iteration 85 done in 20.4s  phi=5.5273e+09  alpha=8.5997e-12
+2026-10-06 14:37:46,534 - INFO - === Extended-space FWI iteration 86/100 ===
+2026-10-06 14:37:50,890 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:37:54,233 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:37:55,281 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:37:55,301 - INFO -   objective=5.5400e+09  alpha=9.0946e-12
+2026-10-06 14:38:00,000 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:38:04,538 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:38:06,664 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:38:06,665 - INFO -   max|dm|=1.2359e-03  max(m)=4.8832e-01
+2026-10-06 14:38:06,835 - INFO - Iteration 86 done in 20.3s  phi=5.5400e+09  alpha=9.0946e-12
+2026-10-06 14:38:06,836 - INFO - === Extended-space FWI iteration 87/100 ===
+2026-10-06 14:38:10,781 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:38:14,585 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:38:15,611 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:38:15,631 - INFO -   objective=5.5525e+09  alpha=9.5906e-12
+2026-10-06 14:38:20,360 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:38:24,975 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:38:27,121 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:38:27,122 - INFO -   max|dm|=1.2927e-03  max(m)=4.8925e-01
+2026-10-06 14:38:27,290 - INFO - Iteration 87 done in 20.5s  phi=5.5525e+09  alpha=9.5906e-12
+2026-10-06 14:38:27,291 - INFO - === Extended-space FWI iteration 88/100 ===
+2026-10-06 14:38:31,316 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:38:35,115 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:38:35,965 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:38:35,985 - INFO -   objective=5.5633e+09  alpha=1.0109e-11
+2026-10-06 14:38:40,698 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:38:45,239 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:38:47,455 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:38:47,456 - INFO -   max|dm|=1.3531e-03  max(m)=4.9021e-01
+2026-10-06 14:38:47,625 - INFO - Iteration 88 done in 20.3s  phi=5.5633e+09  alpha=1.0109e-11
+2026-10-06 14:38:47,625 - INFO - === Extended-space FWI iteration 89/100 ===
+2026-10-06 14:38:51,966 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:38:55,258 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:38:56,357 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:38:56,377 - INFO -   objective=5.5722e+09  alpha=1.0648e-11
+2026-10-06 14:39:01,065 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:39:05,728 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:39:07,829 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:39:07,830 - INFO -   max|dm|=1.4169e-03  max(m)=4.9120e-01
+2026-10-06 14:39:08,162 - INFO - Iteration 89 done in 20.5s  phi=5.5722e+09  alpha=1.0648e-11
+2026-10-06 14:39:08,163 - INFO - === Extended-space FWI iteration 90/100 ===
+2026-10-06 14:39:12,161 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:39:15,953 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:39:17,042 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:39:17,062 - INFO -   objective=5.5803e+09  alpha=1.1225e-11
+2026-10-06 14:39:21,760 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:39:26,378 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:39:28,582 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:39:28,583 - INFO -   max|dm|=1.4794e-03  max(m)=4.9223e-01
+2026-10-06 14:39:28,753 - INFO - Iteration 90 done in 20.6s  phi=5.5803e+09  alpha=1.1225e-11
+2026-10-06 14:39:28,754 - INFO - === Extended-space FWI iteration 91/100 ===
+2026-10-06 14:39:32,750 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:39:36,582 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:39:37,552 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:39:37,572 - INFO -   objective=5.5810e+09  alpha=1.1872e-11
+2026-10-06 14:39:42,299 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:39:46,821 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:39:49,034 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:39:49,035 - INFO -   max|dm|=1.5534e-03  max(m)=4.9329e-01
+2026-10-06 14:39:49,205 - INFO - Iteration 91 done in 20.5s  phi=5.5810e+09  alpha=1.1872e-11
+2026-10-06 14:39:49,206 - INFO - === Extended-space FWI iteration 92/100 ===
+2026-10-06 14:39:53,159 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:39:56,943 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:39:57,939 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:39:57,959 - INFO -   objective=5.5791e+09  alpha=1.2581e-11
+2026-10-06 14:40:02,588 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:40:06,489 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:40:08,126 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:40:08,127 - INFO -   max|dm|=1.6251e-03  max(m)=4.9439e-01
+2026-10-06 14:40:08,257 - INFO - Iteration 92 done in 19.1s  phi=5.5791e+09  alpha=1.2581e-11
+2026-10-06 14:40:08,257 - INFO - === Extended-space FWI iteration 93/100 ===
+2026-10-06 14:40:12,192 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:40:14,968 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:40:16,028 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:40:16,053 - INFO -   objective=5.5547e+09  alpha=1.3177e-11
+2026-10-06 14:40:20,764 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:40:25,335 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:40:27,354 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:40:27,355 - INFO -   max|dm|=1.7322e-03  max(m)=4.9552e-01
+2026-10-06 14:40:27,486 - INFO - Iteration 93 done in 19.2s  phi=5.5547e+09  alpha=1.3177e-11
+2026-10-06 14:40:27,487 - INFO - === Extended-space FWI iteration 94/100 ===
+2026-10-06 14:40:31,447 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:40:35,172 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:40:36,155 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:40:36,180 - INFO -   objective=5.5635e+09  alpha=1.4051e-11
+2026-10-06 14:40:40,859 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:40:45,430 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:40:47,695 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:40:47,696 - INFO -   max|dm|=1.7868e-03  max(m)=4.9695e-01
+2026-10-06 14:40:47,869 - INFO - Iteration 94 done in 20.4s  phi=5.5635e+09  alpha=1.4051e-11
+2026-10-06 14:40:47,870 - INFO - === Extended-space FWI iteration 95/100 ===
+2026-10-06 14:40:51,893 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:40:55,623 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:40:56,506 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:40:56,527 - INFO -   objective=5.5441e+09  alpha=1.4875e-11
+2026-10-06 14:41:01,262 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:41:05,828 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:41:08,052 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:41:08,052 - INFO -   max|dm|=1.8756e-03  max(m)=4.9868e-01
+2026-10-06 14:41:08,225 - INFO - Iteration 95 done in 20.4s  phi=5.5441e+09  alpha=1.4875e-11
+2026-10-06 14:41:08,226 - INFO - === Extended-space FWI iteration 96/100 ===
+2026-10-06 14:41:12,103 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:41:14,916 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:41:17,100 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:41:17,120 - INFO -   objective=5.5148e+09  alpha=1.5781e-11
+2026-10-06 14:41:21,793 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:41:25,571 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:41:26,512 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:41:26,513 - INFO -   max|dm|=1.9747e-03  max(m)=5.0050e-01
+2026-10-06 14:41:26,685 - INFO - Iteration 96 done in 18.5s  phi=5.5148e+09  alpha=1.5781e-11
+2026-10-06 14:41:26,685 - INFO - === Extended-space FWI iteration 97/100 ===
+2026-10-06 14:41:30,668 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:41:33,329 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:41:34,614 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:41:34,634 - INFO -   objective=5.4521e+09  alpha=1.6664e-11
+2026-10-06 14:41:39,203 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:41:43,172 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:41:44,042 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:41:44,043 - INFO -   max|dm|=2.0812e-03  max(m)=5.0237e-01
+2026-10-06 14:41:44,219 - INFO - Iteration 97 done in 17.5s  phi=5.4521e+09  alpha=1.6664e-11
+2026-10-06 14:41:44,219 - INFO - === Extended-space FWI iteration 98/100 ===
+2026-10-06 14:41:48,103 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:41:50,980 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:41:52,127 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:41:52,147 - INFO -   objective=5.3889e+09  alpha=1.7704e-11
+2026-10-06 14:41:56,820 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:42:00,668 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:42:01,557 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:42:01,558 - INFO -   max|dm|=2.1969e-03  max(m)=5.0434e-01
+2026-10-06 14:42:01,730 - INFO - Iteration 98 done in 17.5s  phi=5.3889e+09  alpha=1.7704e-11
+2026-10-06 14:42:01,730 - INFO - === Extended-space FWI iteration 99/100 ===
+2026-10-06 14:42:05,710 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:42:08,376 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:42:09,666 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:42:09,687 - INFO -   objective=5.3097e+09  alpha=1.8951e-11
+2026-10-06 14:42:14,249 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:42:18,185 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:42:19,056 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:42:19,057 - INFO -   max|dm|=2.3298e-03  max(m)=5.0641e-01
+2026-10-06 14:42:19,229 - INFO - Iteration 99 done in 17.5s  phi=5.3097e+09  alpha=1.8951e-11
+2026-10-06 14:42:19,230 - INFO - === Extended-space FWI iteration 100/100 ===
+2026-10-06 14:42:23,172 - INFO -   [alpha pass] 10/24 shots done
+2026-10-06 14:42:25,811 - INFO -   [alpha pass] 20/24 shots done
+2026-10-06 14:42:27,129 - INFO -   [alpha pass] 24/24 shots done
+2026-10-06 14:42:27,149 - INFO -   objective=5.1960e+09  alpha=2.0388e-11
+2026-10-06 14:42:31,789 - INFO -   [gradient pass] 10/24 shots done
+2026-10-06 14:42:35,663 - INFO -   [gradient pass] 20/24 shots done
+2026-10-06 14:42:36,521 - INFO -   [gradient pass] 24/24 shots done
+2026-10-06 14:42:36,521 - INFO -   max|dm|=2.4788e-03  max(m)=5.0859e-01
+2026-10-06 14:42:36,691 - INFO - Iteration 100 done in 17.5s  phi=5.1960e+09  alpha=2.0388e-11
+2026-10-06 14:42:36,692 - INFO - Extended-space FWI finished in 1915.4s

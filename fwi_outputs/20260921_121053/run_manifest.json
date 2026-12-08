@@ -1,0 +1,81 @@
+{
+  "run_name": "20260921_121053",
+  "ray_model_path": "/home/simlab_gpu03/Rahul_FWI/vp_wo_nbl_iter_095(1).npy",
+  "true_model_source": "own_file",
+  "grid": {
+    "nx": 272,
+    "nz": 56,
+    "spacing_m": 62.5
+  },
+  "ricker_freqs_hz": [
+    3.0,
+    5.0,
+    7.0,
+    9.0
+  ],
+  "freq_bands_hz": {
+    "3.0": [
+      2.0,
+      6.0
+    ],
+    "5.0": [
+      4.0,
+      8.0
+    ],
+    "7.0": [
+      6.0,
+      10.0
+    ],
+    "9.0": [
+      8.0,
+      12.0
+    ]
+  },
+  "saturation_criterion": {
+    "window": 5,
+    "rel_tol": 0.001,
+    "min_iters": 8
+  },
+  "stages": {
+    "3.0": {
+      "phi0": 358774880.0,
+      "sd_iterations": 500,
+      "sd_final_phi": 227098847.0,
+      "gn_iterations": 200,
+      "gn_final_phi": 60986.6159362793,
+      "lbfgs_iterations": 500,
+      "lbfgs_final_phi": 6561.006904602051,
+      "vp_final_path": "/home/simlab_gpu03/Rahul_FWI/fwi_outputs/20260921_121053/freq_3Hz/03_lbfgs/vp_final.npy"
+    },
+    "5.0": {
+      "phi0": 170589120.0,
+      "sd_iterations": 500,
+      "sd_final_phi": 105533211.890625,
+      "gn_iterations": 200,
+      "gn_final_phi": 70921634.93359375,
+      "lbfgs_iterations": 500,
+      "lbfgs_final_phi": 149569891.25,
+      "vp_final_path": "/home/simlab_gpu03/Rahul_FWI/fwi_outputs/20260921_121053/freq_5Hz/03_lbfgs/vp_final.npy"
+    },
+    "7.0": {
+      "phi0": 154226368.0,
+      "sd_iterations": 500,
+      "sd_final_phi": 74628757.40625,
+      "gn_iterations": 200,
+      "gn_final_phi": 54998208.48046875,
+      "lbfgs_iterations": 500,
+      "lbfgs_final_phi": 2727243896.0,
+      "vp_final_path": "/home/simlab_gpu03/Rahul_FWI/fwi_outputs/20260921_121053/freq_7Hz/03_lbfgs/vp_final.npy"
+    },
+    "9.0": {
+      "phi0": 121350912.0,
+      "sd_iterations": 500,
+      "sd_final_phi": 46200035.6953125,
+      "gn_iterations": 200,
+      "gn_final_phi": 34416540.3671875,
+      "lbfgs_iterations": 500,
+      "lbfgs_final_phi": 32708558.26953125,
+      "vp_final_path": "/home/simlab_gpu03/Rahul_FWI/fwi_outputs/20260921_121053/freq_9Hz/03_lbfgs/vp_final.npy"
+    }
+  }
+}

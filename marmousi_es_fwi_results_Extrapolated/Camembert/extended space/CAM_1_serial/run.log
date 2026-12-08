@@ -1,0 +1,49 @@
+2026-09-29 11:31:00,213 - INFO -   --- WORKFLOW 1: Computing residuals and alpha ---
+2026-09-29 11:31:00,215 - INFO -     WF1: Processing shot 1/14
+2026-09-29 11:31:02,815 - INFO -       Shot 1: num=7.262560e+14, denom=2.121006e+24, obj=4.381662e+05
+2026-09-29 11:31:02,903 - INFO -     WF1: Processing shot 2/14
+2026-09-29 11:31:05,494 - INFO -       Shot 2: num=7.437562e+14, denom=2.046554e+24, obj=4.910585e+05
+2026-09-29 11:31:05,583 - INFO -     WF1: Processing shot 3/14
+2026-09-29 11:31:08,181 - INFO -       Shot 3: num=7.705808e+14, denom=1.947530e+24, obj=5.529532e+05
+2026-09-29 11:31:08,261 - INFO -     WF1: Processing shot 4/14
+2026-09-29 11:31:10,920 - INFO -       Shot 4: num=8.085493e+14, denom=1.858061e+24, obj=6.230020e+05
+2026-09-29 11:31:11,004 - INFO -     WF1: Processing shot 5/14
+2026-09-29 11:31:13,599 - INFO -       Shot 5: num=8.573784e+14, denom=1.801355e+24, obj=6.907056e+05
+2026-09-29 11:31:13,683 - INFO -     WF1: Processing shot 6/14
+2026-09-29 11:31:16,274 - INFO -       Shot 6: num=9.013171e+14, denom=1.776154e+24, obj=7.306559e+05
+2026-09-29 11:31:16,355 - INFO -     WF1: Processing shot 7/14
+2026-09-29 11:31:18,953 - INFO -       Shot 7: num=9.291718e+14, denom=1.773235e+24, obj=7.518581e+05
+2026-09-29 11:31:19,034 - INFO -     WF1: Processing shot 8/14
+2026-09-29 11:31:21,693 - INFO -       Shot 8: num=9.316922e+14, denom=1.777655e+24, obj=7.534106e+05
+2026-09-29 11:31:21,779 - INFO -     WF1: Processing shot 9/14
+2026-09-29 11:31:24,398 - INFO -       Shot 9: num=9.072171e+14, denom=1.787239e+24, obj=7.331493e+05
+2026-09-29 11:31:24,482 - INFO -     WF1: Processing shot 10/14
+2026-09-29 11:31:27,067 - INFO -       Shot 10: num=8.664538e+14, denom=1.817754e+24, obj=6.965179e+05
+2026-09-29 11:31:27,147 - INFO -     WF1: Processing shot 11/14
+2026-09-29 11:31:29,743 - INFO -       Shot 11: num=8.188857e+14, denom=1.879141e+24, obj=6.313143e+05
+2026-09-29 11:31:29,823 - INFO -     WF1: Processing shot 12/14
+2026-09-29 11:31:32,488 - INFO -       Shot 12: num=7.806995e+14, denom=1.973442e+24, obj=5.611920e+05
+2026-09-29 11:31:32,563 - INFO -     WF1: Processing shot 13/14
+2026-09-29 11:31:35,164 - INFO -       Shot 13: num=7.533045e+14, denom=2.077945e+24, obj=4.984484e+05
+2026-09-29 11:31:35,244 - INFO -     WF1: Processing shot 14/14
+2026-09-29 11:31:37,825 - INFO -       Shot 14: num=7.357323e+14, denom=2.158490e+24, obj=4.448894e+05
+2026-09-29 11:31:37,908 - INFO -   WF1 Complete:
+2026-09-29 11:31:37,908 - INFO -     Total objective: 8.597322e+06
+2026-09-29 11:31:37,908 - INFO -     Total numerator: 1.153100e+16
+2026-09-29 11:31:37,909 - INFO -     Total denominator: 2.679556e+25
+2026-09-29 11:31:37,909 - INFO -     Alpha: 4.303323e-10
+2026-09-29 11:32:57,510 - INFO -   --- WORKFLOW 2: Computing gradients ---
+2026-09-29 11:32:57,514 - INFO -     WF2: Processing shot 1/14
+2026-09-29 11:33:00,282 - INFO -     WF2: Processing shot 2/14
+2026-09-29 11:33:03,006 - INFO -     WF2: Processing shot 3/14
+2026-09-29 11:33:05,727 - INFO -     WF2: Processing shot 4/14
+2026-09-29 11:33:08,540 - INFO -     WF2: Processing shot 5/14
+2026-09-29 11:33:11,261 - INFO -     WF2: Processing shot 6/14
+2026-09-29 11:33:13,976 - INFO -     WF2: Processing shot 7/14
+2026-09-29 11:33:16,703 - INFO -     WF2: Processing shot 8/14
+2026-09-29 11:33:19,427 - INFO -     WF2: Processing shot 9/14
+2026-09-29 11:33:22,247 - INFO -     WF2: Processing shot 10/14
+2026-09-29 11:33:25,002 - INFO -     WF2: Processing shot 11/14
+2026-09-29 11:33:27,734 - INFO -     WF2: Processing shot 12/14
+2026-09-29 11:33:30,543 - INFO -     WF2: Processing shot 13/14
+2026-09-29 11:33:33,274 - INFO -     WF2: Processing shot 14/14
