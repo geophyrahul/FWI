@@ -49,7 +49,7 @@ def parse_args():
     p.add_argument("--snapshot-every", type=int, default=5, help="save a model .npy every N iterations")
     p.add_argument("--workers", type=int, default=0, help="worker processes (0 = cpu_count // 4)")
     p.add_argument("--data", default=os.path.join(HERE, "mar_vel.mat"), help="path to mar_vel.mat")
-    p.add_argument("--outdir", default=os.path.join(HERE, "marmousi_es_fwi_results"))
+    p.add_argument("--outdir", default=os.path.join(HERE, "results", "marmousi_es_fwi_results"))
     return p.parse_args()
 
 

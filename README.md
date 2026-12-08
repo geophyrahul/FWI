@@ -1,3 +1,22 @@
+# FWI — Full Waveform Inversion (Marmousi / Camembert)
+
+## Repository layout
+
+| Path | What it is |
+|---|---|
+| `Marmousi_ES_FWI*.ipynb`, `Marmousi_ES_FWI_full_code.py` | Marmousi evolution-strategy (ES) FWI: notebooks and a standalone script |
+| `Camembert_ES_FWI(1).ipynb`, `Camembert_Reduced_Space_FWI(1).ipynb` | Camembert test model: ES and reduced-space FWI |
+| `Reduced_*.ipynb` | Reduced-space FWI (Marmousi, ray-model, paper figures) |
+| `*_worker.py`, `source.py` | Worker modules imported by the notebooks/scripts (Devito forward/adjoint solves) |
+| `mar_vel.mat`, `mar_vel3.mat` | Marmousi velocity models used as input |
+| `results/` | Saved figures, logs and run manifests (see `results/README.md`) |
+
+Notebooks and scripts import the worker modules and load the `.mat` files from the repository root, so run them from there. Some notebooks contain absolute paths from the original machine (`/home/simlab_gpu03/Rahul_FWI/...`); edit these to your local path. New notebook runs write to the folder names used in each notebook, not necessarily `results/`.
+
+Raw arrays (`.npy`/`.npz`), animations (`.gif`), backups (`.bak`) and the virtual environment are excluded via `.gitignore`.
+
+---
+
 # Full Waveform Inversion (FWI) – Python Workflow (Single-Cell Summary)
 
 1. **Environment Setup**
